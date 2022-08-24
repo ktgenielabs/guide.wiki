@@ -1,1 +1,1 @@
-.
+✔ GenieLabs AI Eco Space는 10월에 오픈 예정입니다.
