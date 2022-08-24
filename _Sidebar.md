@@ -1,6 +1,6 @@
 ### GenieLabs AI API 개발 가이드
 
-### [Home](https://https://github.com/ktgenielabs/guide/wiki)
+### [Home](https://github.com/ktgenielabs/guide/wiki)
 ***
 
 #### AI API 공통 가이드
