@@ -2,8 +2,7 @@
 긍부정 분류 기술은 AI를 활용하여 문장의 전반적인 분위기를 감지할 수 있도록 분류하며, 2개의 서로 다른 감정 상태(긍정, 부정)을 분류하는 기술입니다.
 
 ## 기술 설명
-GenieLabs 사이트를 참고하세요. 
-- [긍부정 분류](https://genielabs.ai/tech/space/introDtl)
+GenieLabs [AI Tech Space](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
 
 ## Request
 
