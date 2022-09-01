@@ -2,12 +2,29 @@
 긍부정 분류 기술은 AI를 활용하여 문장의 전반적인 분위기를 감지할 수 있도록 분류하며, 2개의 서로 다른 감정 상태(긍정, 부정)을 분류하는 기술입니다.
 
 ## 기술 설명
-GenieLabs [AI Tech Space](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+텍스트에 해당하는 긍부정 정보를 분류하고, 긍부정 표현부(긍부정 표현이 잘 드러나는 단어들)의 위치 정보를 추출하여 응답하는 기능을 제공합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
 
 ## Request
+- Base URL: https://aiapi.genielabs.ai/kt/nlp/sentiment-analysis
+- Method: `POST`
+- Request Header : [AI API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95) 참고
 
+- Request Body Parameters (`JSON` 객체)
+
+|   Name   |     Type        |            Description            |
+| -------- | --------------- | --------------------------------- |
+|  `text`  | String (**필수**)| 긍부정 분석할 텍스트 데이터 (1~500자) |
+|  `top_n` | Number (선택)    | 긍부정 표현부 추출 개수 (0~5, default:0) |
 
 ## Response
+
+|   Name   |     Type        |            Description            |
+| -------- | --------------- | --------------------------------- |
+|  `emotion`  | String | 긍부정 분석 결과: positive, negative |
+|  `confidences` | JSON | 긍정(positive)과 부정(negative)에 대한 점수를 float 값으로 제공 |
+|  `expressions*` | JSON | 긍부정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
+
+*Request의 `top_n`이 0 이면 전달하지 않음
 
 
 ## Sample
