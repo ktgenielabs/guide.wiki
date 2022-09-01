@@ -23,7 +23,7 @@
 | -------- | --------------- | --------------------------------- |
 |  `emotion`  | String | 감정 분석 결과: anger, neutral |
 |  `confidences` | JSON | anger과 neutral에 대한 점수를 float 값으로 제공 |
-|  `expressions*` | JSON | 감정 표현부의 문장 내 위치 정보 (단어 시작 index, 단어 길이) |
+|  `expressions*` | JSON | 감정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
 
 *Request의 `top_n`이 0 이면 전달하지 않음
 
