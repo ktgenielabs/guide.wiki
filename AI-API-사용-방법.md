@@ -1,11 +1,28 @@
-## AI API 인증
+## Rest API 공통 Header
+
+- Request Header
+
+|       Name         | Description |
+| ------------------ | ----------- |
+|`x-client-key`      | 클라이언트에게 발급된 API Key 값 |
+|`x-auth-timestamp`  | Signature를 생성하는 Time Stamp 값 (yyyyMMDD24hhmmssSSS) |
+|`x-client-signature`| 클라이언트가 생성한 Signature 값 (AI API 인증 상세 참고)|
+|`Content-Type`      | Application (JSON, Body 파라미터는 각 API 설명서 참고)  |
+
+- Response Header
+
+|       Name         | Description |
+| ------------------ | ----------- |
+|`Content-Type`      | Application (JSON, Body 상세 내용은 각 API 설명서 참고)|
+
+## AI API 인증 상세
 
 AI API 사용을 위해 AI API 신청시에 생성되는 API Key 및 secret 정보를 통해 인증이 필요합니다.
 
 인증을 위해 생성되는 정보는 다음과 같습니다. 
 
-| Parameter     | Desc                                                         |
-| ------------- | ------------------------------------------------------------ |
+| Parameter     | Description                                                 |
+| ------------- | ----------------------------------------------------------- |
 | Client ID     | 사용자별 ID 식별값                                           |
 | Client Key    | AI API App 생성시 클라이언트에게 발급되는 Authorization Key. Key 노출시 재발급 가능 |
 | Client Secret | Client Key 발급시 함께 발급되는 secret Key                   |
@@ -128,3 +145,14 @@ Rest API에서 인증을 사용할 경우, Client ID와 Client Secret 기반으�
   	return signature;
   }
   ```
+
+## Rest API Response Status Code
+API 상태 응답 코드는 다음과 같습니다.
+
+| Status Code | Description       |
+| ----------- | ----------------- |
+| 200         | 요청 성공         |
+| 301         | 서비스 유형 전환에 따른 AI API Serving 서비스 URL 변경 (Response Body에 URL 코드 전달) |
+| 400         | 파라미터 설정 오류  |
+| 401         | 권한 없음          |
+| 500         | 시스템 에러        |
