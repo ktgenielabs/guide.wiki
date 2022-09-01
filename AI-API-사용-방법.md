@@ -27,7 +27,7 @@ AI API 사용을 위해 AI API 신청시에 생성되는 API Key 및 secret 정�
 | Client Key    | AI API App 생성시 클라이언트에게 발급되는 Authorization Key. Key 노출시 재발급 가능 |
 | Client Secret | Client Key 발급시 함께 발급되는 secret Key                   |
 
-### Client Signature 생성
+### 클라이언트 Signature 생성 방법
 
 Rest API에서 인증을 사용할 경우, Client ID와 Client Secret 기반으로 생성한 Client Signature를 통해 인증을 진행합니다. 
 
@@ -42,7 +42,7 @@ Rest API에서 인증을 사용할 경우, Client ID와 Client Secret 기반으�
 
 |                      | Value                       | 예시                                                         |
 | -------------------- | --------------------------- | ------------------------------------------------------------ |
-| 암호화 메시지 데이터 | Client ID + ":" + timestamp | TEST_CLIENT_ID:20210101235959483                             |
+| 암호화 메시지 데이터  | Client ID + ":" + timestamp | TEST_CLIENT_ID:20210101235959483                             |
 | 암호화 키            | Client Secret               | 8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896 |
 
 * 각 언어별로 Signature를 생성하는 샘플 코드는 다음과 같습니다. 
