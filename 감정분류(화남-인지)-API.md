@@ -2,7 +2,7 @@
 감정 분류(화남 인지) 기술은 상담 대화 도메인에 특화된 기술로써, 상담 중 고객의 감정을 모니터링하여 적절한 대응을 하기 위한 기술입니다.
 
 ## 기술 설명
-텍스트에 해당하는 감정 정보를 분류하고, 감정 표현부(감정 표현이 잘 드러나는 단어들)의 위치 정보를 추출하여 응답하는 기능을 제공합니다. 자세한 설명은 GenieLabs [AI Tech Space](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+텍스트에 해당하는 감정 정보를 분류하고, 감정 표현부(감정 표현이 잘 드러나는 단어들)의 위치 정보를 추출하여 응답하는 기능을 제공합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
 
 ## Request
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/emotion-analysis
@@ -14,9 +14,8 @@
 |   Name   |     Type        |            Description            |
 | -------- | --------------- | --------------------------------- |
 |  `text`  | String (**필수**)| 감정 분석할 텍스트 데이터 (1~500자) |
-|  `top_n` | Number (선택)    | 감정 표현부* 추출 개수 (0~5, default:0) |
+|  `top_n` | Number (선택)    | 감정 표현부 추출 개수 (0~5, default:0) |
 
-*감정 표현부: 감정 함유량이 높은 단어들
 
 ## Response
 
