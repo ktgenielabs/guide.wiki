@@ -4,26 +4,40 @@
 ## 기술 설명
 텍스트에 해당하는 감정 정보를 분류하고, 감정 표현부(감정 표현이 잘 드러나는 단어들)의 위치 정보를 추출하여 응답하는 기능을 제공합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
 
-## Request
+## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/emotion-analysis
 - Method: `POST`
-- Request Header : [AI API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95) 참고
+- Request Header
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `Content-Type`  | String (**필수**)| `"application/json"` |
+    |  `x-client-key` | String (**필수**)    | API Key |
+    |  `x-client-timestamp` | String (**필수**)    | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
+    |  `x-client-signature` | String (**필수**)    | Signature 값 **([AI API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95) 참고)** |
 
-- Request Body Parameters (`JSON` 객체)
+- Request Body (`JSON` 객체)
 
-|   Name   |     Type        |            Description            |
-| -------- | --------------- | --------------------------------- |
-|  `text`  | String (**필수**)| 감정 분석할 텍스트 데이터 (1~500자) |
-|  `top_n` | Number (선택)    | 감정 표현부 추출 개수 (0~5, default:0) |
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `text`  | String (**필수**)| 감정 분석할 텍스트 데이터 (1~500자) |
+    |  `top_n` | Number (선택)    | 감정 표현부 추출 개수 (0~5, default:0) |
 
 
 ## Response
+- Status Code
+    |   Code   |     Description      |
+    | -------- | -------------------- |
+    |  `200`  | 요청 성공 |
+    |  `400`  | parameters 설정 오류 |
+    |  `401`  | 권한 없음 |
+    |  `500`  | 시스템 에러 |
 
-|   Name   |     Type        |            Description            |
-| -------- | --------------- | --------------------------------- |
-|  `emotion`  | String | 감정 분석 결과: anger, neutral |
-|  `confidences` | JSON | anger과 neutral에 대한 점수를 float 값으로 제공 |
-|  `expressions*` | JSON | 감정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
+- Response Body (`JSON` 객체)
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `emotion`  | String | 감정 분석 결과: anger, neutral |
+    |  `confidences` | JSON | anger과 neutral에 대한 점수를 float 값으로 제공 |
+    |  `expressions`* | JSON | 감정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
 
 *Request의 `top_n`이 0 이면 전달하지 않음
 
