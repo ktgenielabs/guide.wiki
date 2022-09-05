@@ -4,9 +4,9 @@
 
 |       Name         | Description |
 | ------------------ | ----------- |
-|`x-client-key`      | 클라이언트에게 발급된 API Key 값 |
-|`x-auth-timestamp`  | Signature를 생성하는 Time Stamp 값 (yyyyMMDD24hhmmssSSS) |
-|`x-client-signature`| 클라이언트가 생성한 Signature 값 (AI API 인증 상세 참고)|
+|`x-client-key`      | 클라이언트에게 발급된 client-key |
+|`x-auth-timestamp`  | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
+|`x-client-signature`| Signature 값 (client-id, client-secret, timestamp로 생성)|
 |`Content-Type`      | Application (JSON, Body 파라미터는 각 API 설명서 참고)  |
 
 - Response Header
@@ -17,33 +17,30 @@
 
 ## AI API 인증 상세
 
-AI API 사용을 위해 AI API 신청시에 생성되는 API Key 및 secret 정보를 통해 인증이 필요합니다.
+AI API 사용을 위해서는 Genielabs에서 client-id, client-key, client-secret을 발급받아야 합니다.
 
-인증을 위해 생성되는 정보는 다음과 같습니다. 
+그 뒤, 발급받은 값과 timestamp를 이용하여 signature 값을 생성하고, 이를 활용하여 인증을 수행합니다.
+
+### 인증을 위한 값 (Genielabs에서 발급)
 
 | Parameter     | Description                                                 |
 | ------------- | ----------------------------------------------------------- |
-| Client ID     | 사용자별 ID 식별값                                           |
-| Client Key    | AI API App 생성시 클라이언트에게 발급되는 Authorization Key. Key 노출시 재발급 가능 |
-| Client Secret | Client Key 발급시 함께 발급되는 secret Key                   |
+| client-id     | 사용자별 ID 식별값                                              |
+| client-key    | 클라이언트에게 발급되는 Authorization Key. Key 노출시 재발급 가능      |
+| client-secret | client-key 발급 시, 함께 발급되는 secret Key                     |
 
 ### 클라이언트 Signature 생성 방법
 
-Rest API에서 인증을 사용할 경우, Client ID와 Client Secret 기반으로 생성한 Client Signature를 통해 인증을 진행합니다. 
+Rest API에서 인증을 사용할 경우, client-id, timestamp 및 client-secret 값을 통해 생성한 Client Signature를 통해 인증을 진행합니다.
 
-- Client Signature는 client ID와 Client Secret, 그리고 timestamp 기반으로 HMAC-SHA256알고리즘을 이용하여 생성합니다. 
+- Client Signature 값은 client-id와 timestamp 값을 이어붙인 암호화 메세지 데이터에 client-sceret 값을 암호화 키로 삼아 HMAC-SHA256알고리즘을 적용하여 생성합니다.
 
-|                  | Type              | 예시                                                         |
+|                  |       구성      | 예시                                                         |
 | ---------------- | ----------------- | ------------------------------------------------------------ |
-| timestamp        | YYYYMMddHHmmssSSS | 20210101235959483                                            |
-| Client Signature | Hex String        | “cb40bffdf0c6a447151468df8c6a511d2b1fa0f2f030734ab668979637dce409” |
+| 암호화 메세지 데이터  |    client-id + ":" + timestamp     | TEST_CLIENT_ID:20210101235959483 |
+| 암호화 키          |    client-secret     | 8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896 |
+| Signature        | (HMAC-SHA256적용)     | cb40bffdf0c6a447151468df8c6a511d2b1fa0f2f030734ab668979637dce409 |
 
-* Client Signature 생성을 위한 세부 parameter 값은 다음과 같습니다. 
-
-|                      | Value                       | 예시                                                         |
-| -------------------- | --------------------------- | ------------------------------------------------------------ |
-| 암호화 메시지 데이터  | Client ID + ":" + timestamp | TEST_CLIENT_ID:20210101235959483                             |
-| 암호화 키            | Client Secret               | 8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896 |
 
 * 각 언어별로 Signature를 생성하는 샘플 코드는 다음과 같습니다. 
 
@@ -144,6 +141,24 @@ Rest API에서 인증을 사용할 경우, Client ID와 Client Secret 기반으�
   
   	return signature;
   }
+  ```
+  
+ * Python
+
+  ```python
+  from datetime import datetime
+  import hmac, hashlib
+  
+  # timestamp 생성
+  timestamp = datetime.now().strftime("%Y%m%d%H%M%S%f")[:-3] 
+   
+  client_id = "TEST_CLIENT_ID";
+  client_secret = "8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896";
+  
+  # HMAC 기반 signature 생성
+  signature = hmac.new(
+        key=client_secret.encode("UTF-8"), msg= f"{client_id}:{timestamp}".encode("UTF-8"), digestmod=hashlib.sha256
+    ).hexdigest()
   ```
 
 ## Rest API Response Status Code
