@@ -63,12 +63,11 @@
     }   
    body = json.dumps({"text": "재미있게 잘봤습니다 후속편을 기다리게 만드네요", "top_n": 3}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
-   try:
-        print(response.json())
-   except json.decoder.JSONDecodeError:
-        print(
-            f'json.decoder.JSONDecodeError occured.\nresponse.status_code: "{response.status_code}"\nresponse.text: "{response.text}"'
-        )
+   if response.status_code == 200:
+        try:
+            print(response.json())
+        except json.decoder.JSONDecodeError:
+            print(f'json.decoder.JSONDecodeError occured.\nresponse.text: "{response.text}"')
    ```
 
 ### Response
