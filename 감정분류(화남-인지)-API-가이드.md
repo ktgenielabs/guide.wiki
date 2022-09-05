@@ -64,12 +64,11 @@
     }   
    body = json.dumps({"text": "아까부터 화가 나서 미치겠는데, 어떻게 하지?", "top_n": 3}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
-   try:
-        print(response.json())
-   except json.decoder.JSONDecodeError:
-        print(
-            f'json.decoder.JSONDecodeError occured.\nresponse.status_code: "{response.status_code}"\nresponse.text: "{response.text}"'
-        )
+   if response.status_code == 200:
+        try:
+            print(response.json())
+        except json.decoder.JSONDecodeError:
+            print(f'json.decoder.JSONDecodeError occured.\nresponse.text: "{response.text}"')
    ```
 
 ### Response
