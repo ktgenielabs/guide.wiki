@@ -25,9 +25,9 @@ AI API 사용을 위해서는 Genielabs에서 client-id, client-key, client-secr
 
 | Parameter     | Description                                                 |
 | ------------- | ----------------------------------------------------------- |
-| client-id     | 사용자별 ID 식별값                                              |
-| client-key    | 클라이언트에게 발급되는 Authorization Key. Key 노출시 재발급 가능      |
-| client-secret | client-key 발급 시, 함께 발급되는 secret Key                     |
+| client-id     | Signature 생성시 사용되는 사용자별 ID 식별값                         |
+| client-key    | API 호출 시 Header에 포함되어야 하는 Authorization Key             |
+| client-secret | Signature 생성시 사용되는 암호화 키                                |
 
 ### 클라이언트 Signature 생성 방법
 
