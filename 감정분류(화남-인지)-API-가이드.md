@@ -43,15 +43,36 @@
 
 ## Sample
 ### Request
-```
-curl -k --header 'x-client-key: {apiKey}'
-	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
+- curl 명령어 사용 시,
+   ``` shell
+   curl -k --header 'x-client-key: {apiKey}'
+   	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"text" : "아까부터 화가 나서 미치겠는데, 어떻게 하지?", "top_n" : 3 }' https://aiapi.genielabs.ai/kt/nlp/emotion-analysis
-```
+   ```
+- python 사용 시,
+   ``` python
+   import json
+   import requests
+   headers = {
+        "x-client-key":"{apiKey}",
+        "x-client-signature":"{signature}",
+        "x-auth-timestamp": "{timestamp}"],
+        "Content-Type": "application/json",
+        "charset": "utf-8",
+    }   
+   body = json.dumps({"text": "아까부터 화가 나서 미치겠는데, 어떻게 하지?", "top_n": 3}) 
+   response = requests.post(url, data=body, headers=headers, verify=False)
+   try:
+        print(response.json())
+    except json.decoder.JSONDecodeError:
+        print(
+            f'json.decoder.JSONDecodeError occured.\nresponse.status_code: "{response.status_code}"\nresponse.text: "{response.text}"'
+        )
+   ```
 
 ### Response
-```
+``` json
 {
 "code":"200",
 "message":"Success", 
