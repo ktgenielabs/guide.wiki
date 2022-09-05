@@ -7,22 +7,35 @@
 ## Request
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/sentiment-analysis
 - Method: `POST`
-- Request Header : [AI API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95) 참고
+- Request Header
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `Content-Type`  | String (**필수**)| `"application/json"` |
+    |  `x-client-key` | String (**필수**)    | API Key |
+    |  `x-client-timestamp` | String (**필수**)    | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
+    |  `x-client-signature` | String (**필수**)    | Signature 값 **([AI API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95) 참고)** |
 
 - Request Body Parameters (`JSON` 객체)
 
-|   Name   |     Type        |            Description            |
-| -------- | --------------- | --------------------------------- |
-|  `text`  | String (**필수**)| 긍부정 분석할 텍스트 데이터 (1~500자) |
-|  `top_n` | Number (선택)    | 긍부정 표현부 추출 개수 (0~5, default:0) |
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `text`  | String (**필수**)| 긍부정 분석할 텍스트 데이터 (1~500자) |
+    |  `top_n` | Number (선택)    | 긍부정 표현부 추출 개수 (0~5, default:0) |
 
 ## Response
-
-|   Name   |     Type        |            Description            |
-| -------- | --------------- | --------------------------------- |
-|  `emotion`  | String | 긍부정 분석 결과: positive, negative |
-|  `confidences` | JSON | 긍정(positive)과 부정(negative)에 대한 점수를 float 값으로 제공 |
-|  `expressions*` | JSON | 긍부정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
+- Status Code
+    |   Code   |     Description      |
+    | -------- | -------------------- |
+    |  `200`  | 요청 성공 |
+    |  `400`  | parameters 설정 오류 |
+    |  `401`  | 권한 없음 |
+    |  `500`  | 시스템 에러 |
+- Response Body (`JSON` 객체)
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `emotion`  | String | 긍부정 분석 결과: positive, negative |
+    |  `confidences` | JSON | 긍정(positive)과 부정(negative)에 대한 점수를 float 값으로 제공 |
+    |  `expressions`* | JSON | 긍부정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
 
 *Request의 `top_n`이 0 이면 전달하지 않음
 
