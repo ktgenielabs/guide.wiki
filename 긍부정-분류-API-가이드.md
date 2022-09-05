@@ -74,17 +74,18 @@
 ### Response
 ``` json
 {
-"code":"200",
-  "message":"Success", 
-  "text": "재미있게 잘봤습니다 후속편을 기다리게 만드네요"
-  "result": {
-            "emotion": "positive", 
-             "confidences": {"positive": 0.928, "negative": 0.0685},
-              "expressions": [
-                        "start_offset":0, "length":4,
-                        "start_offset":5, "length":5,
-                        "start_offset":11, "length":4
-               ]
-   }
+  "code":"200",
+  "message":"Success",
+  "text": "재미있게 잘봤습니다 후속편을 기다리게 만드네요",
+  "result": {
+    "emotion": "positive", 
+    "confidences": { "positive": 0.928, "negative": 0.0685},
+    "expressions": [
+      { "start_offset":0, "length":4 },
+      { "start_offset":5, "length":5 },
+      { "start_offset":11, "length":4 }
+    ]
+  }
 }
 ```
+
