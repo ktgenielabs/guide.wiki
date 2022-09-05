@@ -31,7 +31,7 @@ AI API 사용을 위해서는 Genielabs에서 client-id, client-key, client-secr
 
 ### 클라이언트 Signature 생성 방법
 
-Rest API에서 인증을 사용할 경우, client-id, timestamp 및 client-secret 값을 통해 생성한 Client Signature를 통해 인증을 진행합니다.
+Rest API의 경우, client-id와 timestamp 그리고 client-secret 값을 활용하여 Client Signature를 생성한 뒤, 이를 활용하여 인증하게 됩니다.
 
 - Client Signature 값은 client-id와 timestamp 값을 이어붙인 암호화 메세지 데이터에 client-sceret 값을 암호화 키로 삼아 HMAC-SHA256알고리즘을 적용하여 생성합니다.
 
@@ -143,7 +143,7 @@ Rest API에서 인증을 사용할 경우, client-id, timestamp 및 client-secre
   }
   ```
   
- * Python
+  * Python
 
   ```python
   from datetime import datetime
