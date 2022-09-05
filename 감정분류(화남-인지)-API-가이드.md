@@ -13,7 +13,7 @@
     |  `Content-Type`  | String (**필수**)| `"application/json"` |
     |  `x-client-key` | String (**필수**)    | genielabs에서 발급받은 client-key |
     |  `x-client-timestamp` | String (**필수**)    | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
-    |  `x-client-signature` | String (**필수**)    | Signature 값 (genielabs에서 발급받은 client-id와 client-secret으로 생성) ([참고.생성방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95)) |
+    |  `x-client-signature` | String (**필수**)    | Signature 값 (genielabs에서 발급받은 client-id와 client-secret으로 생성) <br> ([참고.생성방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95)) |
 
 - Request Body (`JSON` 객체)
 
