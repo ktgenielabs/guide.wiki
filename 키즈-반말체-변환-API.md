@@ -19,8 +19,9 @@
 
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
-    |  `text`  | String (**필수**)| 감정 분석할 텍스트 데이터 (1~500자) |
-    |  `top_n` | Number (선택)    | 감정 표현부 추출 개수 (0~5, default:0) |
+    |  `input`  | String (**필수**)| 변환 요청 원문 텍스트 |
+    |  `mode` | String (**필수**)    | 스타일링 모드 ('kids' : 카즈모드) |
+    |  `appid` | String (**필수**)    | 호출 단말 ID or 호출 어플리케이션 ID ('NIPA') |
 
 
 ## Response
