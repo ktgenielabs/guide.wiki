@@ -20,8 +20,8 @@
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
     |  `input`  | String (**필수**)| 변환 요청 원문 텍스트 |
-    |  `mode` | String (**필수**)    | 스타일링 모드 ('kids' : 카즈모드) |
-    |  `appid` | String (**필수**)    | 호출 단말 ID or 호출 어플리케이션 ID ('NIPA') |
+    |  `mode` | String (**필수**)    | 스타일링 모드 ("kids" : 키즈모드) |
+    |  `appid` | String (**필수**)    | 호출 단말 ID or 호출 어플리케이션 ID ("NIPA") |
 
 
 ## Response
