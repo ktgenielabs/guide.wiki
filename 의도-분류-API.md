@@ -1,0 +1,89 @@
+## Overview
+대규모 언어 데이터 신경망에 기반하여 파악하고자 하는 의도 문장을 학습시키고 분류하는 기술입니다.
+
+## 기술 설명
+의도 분류(Intent Classification)는 텍스트에 담긴 목적이나 상황 등을 매핑 및 분류하는 기술입니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+
+## Request 
+- Base URL: https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp
+- Method: `POST`
+- Request Header
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `Content-Type`  | String (**필수**)| `"application/json"` |
+    |  `x-client-key` | String (**필수**)    | Genielabs에서 발급받은 client-key |
+    |  `x-client-timestamp` | String (**필수**)    | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
+    |  `x-client-signature` | String (**필수**)    | Signature 값 (genielabs에서 발급받은 client-id와 client-secret으로 생성)<br>([참고.AI API 사용방법](https://github.com/ktgenielabs/guide/wiki/AI-API-사용-방법)) |
+
+- Request Body (`JSON` 객체)
+
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `workspaceId`  | String (**필수**)| 생성한 workspace ID |
+    |  `message` | String (**필수**)    | 입력 문장 |
+    |  `intentLimit` | Number (**필수**)    | 의도분류 개수 (default: 3) |
+
+
+## Response
+- Status Code
+    |   Code   |     Description      |
+    | -------- | -------------------- |
+    |  `200`  | 요청 성공 |
+    |  `400`  | parameters 설정 오류 |
+    |  `401`  | 권한 없음 |
+    |  `500`  | 시스템 에러 |
+
+- Response Body (`JSON` Array)
+    |   Name   |     Type        |            Description            |
+    | -------- | --------------- | --------------------------------- |
+    |  `name`  | String | 의도명 |
+    |  `score` | float | Score |
+    |  `rank` | Number | 순위 |
+
+## Sample
+### Request
+- curl 명령어 사용 시,
+   ``` shell
+   curl -k --header 'x-client-key: {client-key}'
+   	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
+	--header 'Content-Type: application/json' --header 'charset: utf-8'
+	-d '{"workspaceId" : "WORKSPACE_ID", "message" : "보험료 입금 계좌 알려줘" }' https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp
+   ```
+- python 사용 시,
+   ``` python
+   import json
+   import requests
+   url = "https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp"
+   headers = {
+        "x-client-key":"{apiKey}",
+        "x-client-signature":"{signature}",
+        "x-auth-timestamp": "{timestamp}"],
+        "Content-Type": "application/json",
+        "charset": "utf-8",
+    }   
+   body = json.dumps({"workspaceId" : "WORKSPACE_ID", "message" : "보험료 입금 계좌 알려줘"}) 
+   response = requests.post(url, data=body, headers=headers, verify=False)
+   if response.status_code == 200:
+       try:
+           print(response.json())
+       except json.decoder.JSONDecodeError:
+           print(f'json.decoder.JSONDecodeError occured.\nresponse.text: "{response.text}"')
+   else:
+       print(f"response.status_code: {response.status_code}\nresponse.text: {response.text}")
+   ```
+
+### Response
+``` json
+{
+  "resultCode": "200", 
+  "resultMsg": "OK", 
+  "message": None, 
+  "intents": [
+    {"resultCode": "200", "resultMsg": "OK", "name": "IB_상담사연결_보험계약대출상담보험조회기타_입금사항안내", "score": 0.5810589, "rank": 1}, 
+    {"resultCode": "200", "resultMsg": "OK", "name": "IB_납입_보험료_보험료납입", "score": 0.2535409, "rank": 2}, 
+    {"resultCode": "200", "resultMsg": "OK", "name": "IB_상담사연결_보험료납입및정보변경_보험료납입", "score": 0.103726014, "rank": 3}
+  ]
+}
+```
+
+***
