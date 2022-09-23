@@ -33,14 +33,10 @@
     |  `401`  | 권한 없음 |
     |  `500`  | 시스템 에러 |
 
-- Response Body (`JSON` 객체)
+- Response Body 
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
-    |  `emotion`  | String | 감정 분석 결과: anger, neutral |
-    |  `confidences` | JSON | anger과 neutral에 대한 점수를 float 값으로 제공 |
-    |  `expressions`* | JSON | 감정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
-
-    *Request의 `top_n`이 0 이면 전달하지 않음
+    |  `stylized`  | String | 최종 스타일링 적용된 텍스트 |
 
 ## Sample
 ### Request
@@ -49,7 +45,7 @@
    curl -k --header 'x-client-key: {client-key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
-	-d '{"text" : "아까부터 화가 나서 미치겠는데, 어떻게 하지?", "top_n" : 3 }' https://aiapi.genielabs.ai/kt/nlp/emotion-analysis
+	-d '{"input" : "강아지는 언제나 귀여운 것 같습니다", "mode" : "kids", "appid" : "NIPA" }' https://aiapi.genielabs.ai/kt/nlp/dynamic-styling
    ```
 - python 사용 시,
    ``` python
@@ -63,7 +59,7 @@
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
-   body = json.dumps({"text": "아까부터 화가 나서 미치겠는데, 어떻게 하지?", "top_n": 3}) 
+   body = json.dumps({"input" : "강아지는 언제나 귀여운 것 같습니다", "mode" : "kids", "appid" : "NIPA"}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
    if response.status_code == 200:
        try:
@@ -79,16 +75,8 @@
 {
   "code":"200",
   "message":"Success",
-  "text": "아까부터 화가 나서 미치겠는데, 어떻게 하지?",
-  "result": {
-    "emotion": "anger", 
-    "confidences": { "anger": 1.4227, "neutral": -1.9582 },
-    "expressions": [
-      { "start_offset":6, "length":2 },
-      { "start_offset":9, "length":2 },
-      { "start_offset":11, "length":5 }
-    ]
-  }
+  "input": "강아지는 언제나 귀여운 것 같습니다",
+  "stylized": "강아지는 엄청 귀여워"
 }
 ```
 
