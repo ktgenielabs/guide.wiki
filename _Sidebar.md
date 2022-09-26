@@ -10,3 +10,8 @@
 #### 초거대 AI API 사용 가이드
 - [감정분류(화남 인지) API](https://github.com/ktgenielabs/guide/wiki/%EA%B0%90%EC%A0%95%EB%B6%84%EB%A5%98(%ED%99%94%EB%82%A8-%EC%9D%B8%EC%A7%80)-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [긍부정분류 API](https://github.com/ktgenielabs/guide/wiki/%EA%B8%8D%EB%B6%80%EC%A0%95-%EB%B6%84%EB%A5%98-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [Paraphrasing API](https://github.com/ktgenielabs/guide/wiki/Paraphrasing-API)
+- [구문분석 API](https://github.com/ktgenielabs/guide/wiki/%EA%B5%AC%EB%AC%B8%EB%B6%84%EC%84%9D-API)
+- [사투리 스타일 변환 API](https://github.com/ktgenielabs/guide/wiki/%EC%82%AC%ED%88%AC%EB%A6%AC-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%B3%80%ED%99%98-API)
+- [의도분류 API](https://github.com/ktgenielabs/guide/wiki/%EC%9D%98%EB%8F%84-%EB%B6%84%EB%A5%98-API)
+- [키즈 반말체 변환 API](https://github.com/ktgenielabs/guide/wiki/%ED%82%A4%EC%A6%88-%EB%B0%98%EB%A7%90%EC%B2%B4-%EB%B3%80%ED%99%98-API)
