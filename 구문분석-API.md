@@ -49,6 +49,28 @@
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"src" : "ew0KICAgICJjbGllbnRLZXkiOiAiYWFhYTEyMzQtYmJiNTY3LWNjYzg5MC1kZGRkMTIzNCIsDQogICAgInNpZ25hdHVyZSI6ICIyMGQ0MzA3OWZlMDIyNDUyOTEwMjAwZGM3NDQ0NTNlOTNjN2VhYzU2OTdjMDliNWZkODkyZWQxYjAyNzE3MjRlIiwNCiAgICAicmVxdWVzdERhdGVUaW1lIjogIjIwMjEwMjE3MTAyMzU5MzM0IiwNCiAgICAiZGF0YSI6IHsNCiAgICAgICAgInVzZXJJZCI6ICJ1c2VyMSIsDQogICAgICAgICJyZWNTZXEiOiAxLA0KICAgICAgICAiYmFzZTY0d2F2IjogIg0KICAgIH0NCn0NCg==", "srcType" : "F" }' https://aiapi.genielabs.ai/kt/nlp/syntax-analysis
    ```
+- python 사용 시,
+   ``` python
+   import json
+   import requests
+   url = "https://aiapi.genielabs.ai/kt/nlp/emotion-analysis"
+   headers = {
+        "x-client-key":"{apiKey}",
+        "x-client-signature":"{signature}",
+        "x-auth-timestamp": "{timestamp}"],
+        "Content-Type": "application/json",
+        "charset": "utf-8",
+    }   
+   body = json.dumps({"src" : "ew0KICAgICJjbGllbnRLZXkiOiAiYWFhYTEyMzQtYmJiNTY3LWNjYzg5MC1kZGRkMTIzNCIsDQogICAgInNpZ25hdHVyZSI6ICIyMGQ0MzA3OWZlMDIyNDUyOTEwMjAwZGM3NDQ0NTNlOTNjN2VhYzU2OTdjMDliNWZkODkyZWQxYjAyNzE3MjRlIiwNCiAgICAicmVxdWVzdERhdGVUaW1lIjogIjIwMjEwMjE3MTAyMzU5MzM0IiwNCiAgICAiZGF0YSI6IHsNCiAgICAgICAgInVzZXJJZCI6ICJ1c2VyMSIsDQogICAgICAgICJyZWNTZXEiOiAxLA0KICAgICAgICAiYmFzZTY0d2F2IjogIg0KICAgIH0NCn0NCg==", "srcType" : "F"}) 
+   response = requests.post(url, data=body, headers=headers, verify=False)
+   if response.status_code == 200:
+       try:
+           print(response.json())
+       except json.decoder.JSONDecodeError:
+           print(f'json.decoder.JSONDecodeError occured.\nresponse.text: "{response.text}"')
+   else:
+       print(f"response.status_code: {response.status_code}\nresponse.text: {response.text}")
+   ```
 
 ### Response
 ``` json
