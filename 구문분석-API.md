@@ -2,7 +2,7 @@
 입력된 문장에 대해 각 단어 간의 의존 관계 분석 및 의존 관계 레이블을 제공하는 기술입니다.
 
 ## 기술 설명
-어순이 고정적이지 않고 문장 성ㅇ분의 생략이 빈번한 한국어에 적합한 의존 구문 분석 방법론을 사용합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+어순이 고정적이지 않고 문장 성분의 생략이 빈번한 한국어에 적합한 의존 구문 분석 방법론을 사용합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/syntax-analysis
