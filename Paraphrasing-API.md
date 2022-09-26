@@ -54,6 +54,29 @@
 	-d '{"user_id" : "NIPA", "ret_sentences" : 3, "diversity": "1", "domain": "1",
 	"data": ["숙소가 가깝고, 지하철을 타기 편합니다.", "좋은 아침입니다. 행복한 하루 되세요~"]}' https://aiapi.genielabs.ai/kt/nlp/paraphrasing
    ```
+- python 사용 시,
+   ``` python
+   import json
+   import requests
+   url = "https://aiapi.genielabs.ai/kt/nlp/emotion-analysis"
+   headers = {
+        "x-client-key":"{apiKey}",
+        "x-client-signature":"{signature}",
+        "x-auth-timestamp": "{timestamp}"],
+        "Content-Type": "application/json",
+        "charset": "utf-8",
+    }   
+   body = json.dumps({"user_id" : "NIPA", "ret_sentences" : 3, "diversity": "1", "domain": "1",
+	"data": ["숙소가 가깝고, 지하철을 타기 편합니다.", "좋은 아침입니다. 행복한 하루 되세요~"]}) 
+   response = requests.post(url, data=body, headers=headers, verify=False)
+   if response.status_code == 200:
+       try:
+           print(response.json())
+       except json.decoder.JSONDecodeError:
+           print(f'json.decoder.JSONDecodeError occured.\nresponse.text: "{response.text}"')
+   else:
+       print(f"response.status_code: {response.status_code}\nresponse.text: {response.text}")
+   ```
 
 ### Response
 ``` json
