@@ -4,6 +4,8 @@
 ## 기술 설명
 의도 분류(Intent Classification)는 텍스트에 담긴 목적이나 상황 등을 매핑 및 분류하는 기술입니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
 
+API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. [의도분류학습(파인튜닝) 가이드](https://github.com/ktgenielabs/guide/wiki/%EC%9D%98%EB%8F%84-%EB%B6%84%EB%A5%98-%ED%95%99%EC%8A%B5(%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D-)%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하세요.
+
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp
 - Method: `POST`
