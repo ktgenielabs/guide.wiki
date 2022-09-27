@@ -13,13 +13,13 @@
     |  `Content-Type`  | String (**필수**)| `"application/json"` |
     |  `x-client-key` | String (**필수**)    | Genielabs에서 발급받은 client-key |
     |  `x-client-timestamp` | String (**필수**)    | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
-    |  `x-client-signature` | String (**필수**)    | Signature 값 (genielabs에서 발급받은 client-id와 client-secret으로 생성)<br>([참고.AI API 사용방법](https://github.com/ktgenielabs/guide/wiki/AI-API-사용-방법)) |
+    |  `x-client-signature` | String (**필수**)    | Signature 값 (genielabs에서 발급받은 client-id와 client-secret으로 생성)<br>(참고. [AI API 사용방법](https://github.com/ktgenielabs/guide/wiki/AI-API-사용-방법)) |
 
 - Request Body (`JSON` 객체)
 
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
-    |  `workspaceId`  | String (**필수**)| 생성한 workspace ID |
+    |  `workspaceId`  | String (**필수**)| 생성한 workspace ID<br>(참고. [의도분류학습(파인튜닝) 가이드](https://github.com/ktgenielabs/guide/wiki/%EC%9D%98%EB%8F%84-%EB%B6%84%EB%A5%98-%ED%95%99%EC%8A%B5(%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D-)%EA%B0%80%EC%9D%B4%EB%93%9C)) |
     |  `message` | String (**필수**)    | 입력 문장 |
     |  `intentLimit` | Number (**필수**)    | 의도분류 개수 (default: 3) |
 
