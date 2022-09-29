@@ -51,7 +51,7 @@
    ``` python
    import json
    import requests
-   url = "https://aiapi.genielabs.ai/kt/nlp/emotion-analysis"
+   url = "https://aiapi.genielabs.ai/kt/nlp/dynamic-styling"
    headers = {
         "x-client-key":"{apiKey}",
         "x-client-signature":"{signature}",
