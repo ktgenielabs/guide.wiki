@@ -47,7 +47,7 @@
    curl -k --header 'x-client-key: {client-key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
-	-d '{"src" : "ew0KICAgICJjbGllbnRLZXkiOiAiYWFhYTEyMzQtYmJiNTY3LWNjYzg5MC1kZGRkMTIzNCIsDQogICAgInNpZ25hdHVyZSI6ICIyMGQ0MzA3OWZlMDIyNDUyOTEwMjAwZGM3NDQ0NTNlOTNjN2VhYzU2OTdjMDliNWZkODkyZWQxYjAyNzE3MjRlIiwNCiAgICAicmVxdWVzdERhdGVUaW1lIjogIjIwMjEwMjE3MTAyMzU5MzM0IiwNCiAgICAiZGF0YSI6IHsNCiAgICAgICAgInVzZXJJZCI6ICJ1c2VyMSIsDQogICAgICAgICJyZWNTZXEiOiAxLA0KICAgICAgICAiYmFzZTY0d2F2IjogIg0KICAgIH0NCn0NCg==", "srcType" : "F" }' https://aiapi.genielabs.ai/kt/nlp/syntax-analysis
+	-d '{"src" : "덕분에 우리 과학의 미래가 밝습니다.", "srcType" : "T" }' https://aiapi.genielabs.ai/kt/nlp/syntax-analysis
    ```
 - python 사용 시,
    ``` python
@@ -61,7 +61,7 @@
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
-   body = json.dumps({"src" : "ew0KICAgICJjbGllbnRLZXkiOiAiYWFhYTEyMzQtYmJiNTY3LWNjYzg5MC1kZGRkMTIzNCIsDQogICAgInNpZ25hdHVyZSI6ICIyMGQ0MzA3OWZlMDIyNDUyOTEwMjAwZGM3NDQ0NTNlOTNjN2VhYzU2OTdjMDliNWZkODkyZWQxYjAyNzE3MjRlIiwNCiAgICAicmVxdWVzdERhdGVUaW1lIjogIjIwMjEwMjE3MTAyMzU5MzM0IiwNCiAgICAiZGF0YSI6IHsNCiAgICAgICAgInVzZXJJZCI6ICJ1c2VyMSIsDQogICAgICAgICJyZWNTZXEiOiAxLA0KICAgICAgICAiYmFzZTY0d2F2IjogIg0KICAgIH0NCn0NCg==", "srcType" : "F"}) 
+   body = json.dumps({"src" : "덕분에 우리 과학의 미래가 밝습니다.", "srcType" : "T"}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
    if response.status_code == 200:
        try:
