@@ -15,13 +15,22 @@
     |  `x-auth-timestamp` | String (**필수**)    | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
     |  `x-client-signature` | String (**필수**)    | Signature 값 (genielabs에서 발급받은 client-id와 client-secret으로 생성)<br>([참고.AI API 사용방법](https://github.com/ktgenielabs/guide/wiki/AI-API-사용-방법)) |
 
-- Request Body (`JSON` 객체)
-
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `src`  | String (**필수**)| 구문 분석 요청할 일반 텍스트 또는 파일을 Base64로 인코딩한 문자열 (1024자 제한) |
-    |  `srcType` | String (**필수**)    | 요청 타입 ("T" : 일반 텍스트, "F" : 파일을 Base64로 인코딩) |
-
+- Request Body (`JSON` 객체)<table>
+  <th colspan="2"> Name </th>
+  <th> Type </th>
+  <th> Description </th>
+  <tr>
+    <td rowspan="2">data</td>
+    <td>src</td>
+    <td>String (<b>필수</b>)</td>
+    <td>구문 분석 요청할 일반 텍스트 또는 파일을 Base64로 인코딩한 문자열 (1024자 제한)</td>
+  </tr>
+  <tr>
+    <td>srcType</td>
+    <td>String (<b>필수</b>)</td>
+    <td>요청 타입 ("T" : 일반 텍스트, "F" : 파일을 Base64로 인코딩)</td>
+  </tr>
+</table>
 
 ## Response
 - Status Code
