@@ -56,7 +56,7 @@
    curl -k --header 'x-client-key: {client-key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
-	-d '{"src" : "덕분에 우리 과학의 미래가 밝습니다.", "srcType" : "T" }' https://aiapi.genielabs.ai/kt/nlp/syntax-analysis
+	-d '{"data":{"src" : "덕분에 우리 과학의 미래가 밝습니다.", "srcType" : "T"}}' https://aiapi.genielabs.ai/kt/nlp/syntax-analysis
    ```
 - python 사용 시,
    ``` python
@@ -70,7 +70,7 @@
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
-   body = json.dumps({"src" : "덕분에 우리 과학의 미래가 밝습니다.", "srcType" : "T"}) 
+   body = json.dumps({"data":{"src" : "덕분에 우리 과학의 미래가 밝습니다.", "srcType" : "T"}}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
    if response.status_code == 200:
        try:
