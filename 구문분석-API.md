@@ -23,7 +23,7 @@
     <td rowspan="2">data</td>
     <td>src</td>
     <td>String (<b>필수</b>)</td>
-    <td>구문 분석 요청할 일반 텍스트 또는 파일을 Base64로 인코딩한 문자열 (1024자 제한)</td>
+    <td>구문 분석 요청할 일반 텍스트 또는 파일을 Base64로 인코딩한 문자열 (256자 제한)</td>
   </tr>
   <tr>
     <td>srcType</td>
