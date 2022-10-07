@@ -19,7 +19,7 @@
 
 AI API 사용을 위해서는 Genielabs에서 client-id, client-key, client-secret을 발급받아야 합니다.
 
-그 뒤, 발급받은 값과 timestamp를 이용하여 signature 값을 생성하고, 이를 활용하여 인증을 수행합니다.
+그 뒤, 발급받은 값과 timestamp (KST 기준)를 이용하여 signature 값을 생성하고, 이를 활용하여 인증을 수행합니다. timestamp와 signature 값은 호출 시 마다 생성되어야 하며, timestamp와 호출 시점의 시간차가 1분 이내여야 합니다.
 
 ### 인증을 위한 값 (Genielabs에서 발급)
 
