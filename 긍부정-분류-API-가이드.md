@@ -31,13 +31,45 @@
     |  `401`  | 권한 없음 |
     |  `500`  | 시스템 에러 |
 - Response Body (`JSON` 객체)
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `emotion`  | String | 긍부정 분석 결과: positive, negative |
-    |  `confidences` | JSON | 긍정(positive)과 부정(negative)에 대한 점수를 float 값으로 제공 |
-    |  `expressions`* | JSON | 긍부정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
-
-*Request의 `top_n`이 0 이면 전달하지 않음
+    <table>
+    <tr>
+      <td colspan="2"><b>Name</td>
+      <td><b>Type</td>
+      <td><b>Description</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>code</code></td>
+      <td>Number</td>
+      <td>결과: 200(정상), 기타(오류)</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>text</code></td>
+      <td>String</td>
+      <td>요청한 텍스트</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>result</code></td>
+      <td>JSON</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td rowspan="3"></td>
+      <td><code>emotion</code></td>
+      <td>String</td>
+      <td>긍부정 분석 결과: positive, negative</td>
+    </tr>
+    <tr>
+      <td><code>confidences</code></td>
+      <td>JSON</td>
+      <td>positive와 negative에 대한 점수를 float 값으로 제공</td>
+    </tr>
+    <tr>
+      <td><code>expressions</code>*</td>
+      <td>JSON</td>
+      <td>긍부정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length)</td>
+    </tr>
+    </table>
+    * Request의 <code>top_n</code>이 0 이면 전달하지 않음
 
 
 ## Sample
