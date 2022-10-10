@@ -17,9 +17,9 @@
 
 ## AI API 인증 상세
 
-AI API 사용을 위해서는 Genielabs에서 client-id, client-key, client-secret을 발급받아야 합니다.
+AI API 사용을 위해서는 Genielabs 내 Developer Console 에서 `client-id`, `client-key`, `client-secret`을 발급받아야 합니다.
 
-그 뒤, 발급받은 값과 timestamp (KST 기준)를 이용하여 signature 값을 생성하고, 이를 활용하여 인증을 수행합니다. timestamp와 signature 값은 호출 시 마다 생성되어야 하며, timestamp와 호출 시점의 시간차가 1분 이내여야 합니다.
+그 뒤, 발급받은 `client-id` 값과 `timestamp` (KST 기준)를 이용하여 `signature` 값을 생성하고, 이를 활용하여 인증을 수행합니다. `timestamp`와 `signature` 값은 호출 시 마다 생성되어야 하며, `timestamp`와 호출 시점의 시간차가 1분 이내여야 합니다.
 
 ### 인증을 위한 값 (Genielabs에서 발급)
 
@@ -33,7 +33,7 @@ AI API 사용을 위해서는 Genielabs에서 client-id, client-key, client-secr
 
 Rest API의 경우, client-id와 timestamp 그리고 client-secret 값을 활용하여 Client Signature를 생성한 뒤, 이를 활용하여 인증하게 됩니다.
 
-- Client Signature 값은 client-id와 timestamp 값을 이어붙인 암호화 메세지 데이터에 client-sceret 값을 암호화 키로 삼아 HMAC-SHA256알고리즘을 적용하여 생성합니다.
+- Client Signature 값은 client-id와 timestamp 값을 이어붙인 암호화 메세지 데이터에 client-secret 값을 암호화 키로 삼아 HMAC-SHA256알고리즘을 적용하여 생성합니다.
 
 |                  |       구성      | 예시                                                         |
 | ---------------- | ----------------- | ------------------------------------------------------------ |
