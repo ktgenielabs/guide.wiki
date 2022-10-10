@@ -36,11 +36,50 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. [의�
     |  `500`  | 시스템 에러 |
 
 - Response Body (`JSON` Array)
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `name`  | String | 의도명 |
-    |  `score` | float | Score |
-    |  `rank` | Number | 순위 |
+    <table>
+    <tr>
+      <td colspan="2"><b>Name</td>
+      <td><b>Type</td>
+      <td><b>Description</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>resultCode</code></td>
+      <td>String</td>
+      <td>결과: 200(정상), 기타(오류)</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>resultMsg</code></td>
+      <td>String</td>
+      <td>결과 메시지</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>message</code></td>
+      <td>String</td>
+      <td>입력 문장</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>intents</code></td>
+      <td>JSON</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td rowspan="3"></td>
+      <td><code>name</code></td>
+      <td>String</td>
+      <td>의도명</td>
+    </tr>
+    <tr>
+      <td><code>score</code></td>
+      <td>float</td>
+      <td>의도명 별 추론된 점수 값</td>
+    </tr>
+    <tr>
+      <td><code>rank</code></td>
+      <td>JSON</td>
+      <td>순위</td>
+    </tr>
+    </table>
+
 
 ## Sample
 ### Request
