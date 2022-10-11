@@ -42,12 +42,55 @@
     |  `500`  | 시스템 에러 |
 
 - Response Body (`JSON` Array)
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `INDEX`  | Number | 인덱스 |
-    |  `WORD_FORM` | String | 단어 |
-    |  `HEAD` | Number | 지배소 인덱스 |
-    |  `DEPREL` | String | 의존관계 레이블 |
+    <table>
+    <tr>
+      <td colspan="3"><b>Name</td>
+      <td><b>Type</td>
+      <td><b>Description</td>
+    </tr>
+    <tr>
+      <td colspan="3"><code>resultcode</code></td>
+      <td>String</td>
+      <td>결과: 0000(정상), 9001(서비스 내부 요류), 9999(기타 오류)</td>
+    </tr>
+    <tr>
+      <td colspan="3"><code>resultMessage</code></td>
+      <td>String</td>
+      <td>결과 메시지</td>
+    </tr>
+    <tr>
+      <td colspan="3"><code>data</code></td>
+      <td>JSON</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td rowspan="5"></td>
+      <td colspan="2"><code>dependency</code></td>
+      <td>JSON Array</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td rowspan="4"></td>
+      <td><code>INDEX</code></td>
+      <td>Number</td>
+      <td>인덱스</td>
+    </tr>
+    <tr>
+      <td><code>WORD_FORM</code></td>
+      <td>String</td>
+      <td>단어</td>
+    </tr>
+    <tr>
+      <td><code>HEAD</code></td>
+      <td>Number</td>
+      <td>지배소 인덱스</td>
+    </tr>
+    <tr>
+      <td><code>DEPREL</code></td>
+      <td>String</td>
+      <td>의존관계 레이블</td>
+    </tr>
+    </table>
 
 ## Sample
 ### Request
