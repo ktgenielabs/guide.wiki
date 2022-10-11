@@ -41,6 +41,11 @@
       <td colspan="2"><b>Description</td>
     </tr>
     <tr>
+      <td><code>action</code></td>
+      <td>String</td>
+      <td colspan="2">v1/styling</td>
+    </tr>
+    <tr>
       <td rowspan="5"><code>code</code></td>
       <td rowspan="5">String</td>
       <td rowspan="5">결과 코드</td>
@@ -59,9 +64,13 @@
       <td> <code>500</code>: 서버 내부 오류 </td>
     </tr>
     <tr>
-      <td><code>message</code></td>
-      <td>String</td>
-      <td colspan="2">결과 메시지</td>
+      <td rowspan="2"><code>inference_type</code></td>
+      <td rowspan="2">String</td>
+      <td rowspan="2">불용어 포함여부</td>
+      <td> <code>FoundStopword</code>: input에 욕설 등 불용어가 포함된 경우. <code>stylized</code> 값은 입력 문장으로 응답 </td>
+    </tr>
+      <td> <code>NotFoundStopword</code>: input에 불용어가 미포함된 경우 </td>
+    <tr>
     </tr>
     <tr>
       <td><code>input</code></td>
