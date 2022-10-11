@@ -5,7 +5,7 @@
 |       Name         | Description |
 | ------------------ | ----------- |
 |`x-client-key`      | 클라이언트에게 발급된 client-key |
-|`x-auth-timestamp`  | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
+|`x-auth-timestamp`  | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) (KST) |
 |`x-client-signature`| Signature 값 (client-id, client-secret, timestamp로 생성)|
 |`Content-Type`      | Application (JSON, Body 파라미터는 각 API 설명서 참고)  |
 
@@ -148,9 +148,10 @@ Rest API의 경우, client-id와 timestamp 그리고 client-secret 값을 활용
   ```python
   from datetime import datetime
   import hmac, hashlib
+  from pytz import timezone
   
   # timestamp 생성
-  timestamp = datetime.now().strftime("%Y%m%d%H%M%S%f")[:-3] 
+  timestamp = datetime.now(timezone("Asia/Seoul")).strftime("%Y%m%d%H%M%S%f")[:-3] 
    
   client_id = "TEST_CLIENT_ID";
   client_secret = "8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896";
