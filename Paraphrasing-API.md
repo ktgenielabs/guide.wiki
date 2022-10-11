@@ -36,12 +36,42 @@
     |  `500`  | 시스템 에러 |
 
 - Response Body (`JSON` 객체)
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `code`  | String | 결과 유형 |
-    |  `message` | String | 결과 메시지 |
-    |  `resultCnt` | Number | 결과 index 수 |
-    |  `result` | List | 데이터 증강된 결과 문장 리스트 |
+    <table>
+    <tr>
+      <td><b>Name</td>
+      <td><b>Type</td>
+      <td><b>Description</td>
+    </tr>
+    <tr>
+      <td rowspan="4"><code>code</code></td>
+      <td rowspan="4">Number</td>
+      <td><code>200</code>: 정상</td>
+    </tr>
+    <tr>
+      <td><code>400</code>: 필수 파라미터 누락 </td>
+    </tr>
+    <tr>
+      <td><code>500</code>: Internal Server Error </td>
+    </tr>
+    <tr>
+      <td><code>503</code>: Prediction Failed </td>
+    </tr>
+    <tr>
+      <td><code>message</code></td>
+      <td>String</td>
+      <td>결과 메시지</td>
+    </tr>
+    <tr>
+      <td><code>resultCnt</code></td>
+      <td>Number</td>
+      <td>결과 index 수</td>
+    </tr>
+    <tr>
+      <td><code>result</code></td>
+      <td>List</td>
+      <td>데이터 증강된 결과 문장 리스트</td>
+    </tr>
+    </table>
 
 
 ## Sample
