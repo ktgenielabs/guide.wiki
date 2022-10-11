@@ -20,8 +20,8 @@
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
     |  `input`  | String (**필수**)| 변환 요청 원문 텍스트 |
-    |  `mode` | String (**필수**)    | 스타일링 모드 ("kids" : 키즈모드) |
-    |  `appid` | String (**필수**)    | 호출 단말 ID or 호출 어플리케이션 ID ("NIPA") |
+    |  `mode` | String (**필수**)    | 스타일링 모드 ("kids") |
+    |  `appid` | String (**필수**)    | 호출 ID ("NIPA") |
 
 
 ## Response
@@ -34,9 +34,46 @@
     |  `500`  | 시스템 에러 |
 
 - Response Body 
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `stylized`  | String | 최종 스타일링 적용된 텍스트 |
+    <table>
+    <tr>
+      <td><b>Name</td>
+      <td><b>Type</td>
+      <td colspan="2"><b>Description</td>
+    </tr>
+    <tr>
+      <td rowspan="5"><code>code</code></td>
+      <td rowspan="5">String</td>
+      <td rowspan="5">결과 코드</td>
+      <td> <code>200</code>: 추론 응답 성공 </td>
+    </tr>
+    <tr>
+      <td> <code>400</code>: 필수 파라미터 누락, 입력 텍스트가 0글자인 경우 </td>
+    </tr>
+    <tr>
+      <td> <code>401</code>: Unauthorized </td>
+    </tr>
+    <tr>
+      <td> <code>413</code>: 입력 텍스트 글자수가 너무 많은 경우 </td>
+    </tr>
+    <tr>
+      <td> <code>500</code>: 서버 내부 오류 </td>
+    </tr>
+    <tr>
+      <td><code>message</code></td>
+      <td>String</td>
+      <td colspan="2">결과 메시지</td>
+    </tr>
+    <tr>
+      <td><code>input</code></td>
+      <td>String</td>
+      <td colspan="2">변환 요청한 텍스트</td>
+    </tr>
+    <tr>
+      <td><code>stylized</code></td>
+      <td>String</td>
+      <td colspan="2">최종 스타일링 적용된 텍스트</td>
+    </tr>
+    </table>
 
 ## Sample
 ### Request
