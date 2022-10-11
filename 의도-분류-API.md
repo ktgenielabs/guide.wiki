@@ -59,7 +59,7 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. [의�
     </tr>
     <tr>
       <td colspan="2"><code>intents</code></td>
-      <td>JSON</td>
+      <td>JSON Array</td>
       <td> </td>
     </tr>
     <tr>
