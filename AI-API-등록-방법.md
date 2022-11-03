@@ -35,6 +35,7 @@
 ## Step 2️⃣. API 등록
 1. [GenieLabs](genielabs.ai/accout/login) 회원가입 및 로그인 후 [Developer Console > API Provider > API 등록](https://genielabs.ai/console/provider/status)을 통해 신청합니다.
 2. API 등록 신청 페이지를 작성 후 등록 신청합니다. 
+    * 이용 범위와 상관 없이 API 리스트는 AI Eco Space에 노출되며, 범위에 따라 상세조회, API 사용 신청 권한이 설정됨
     * `Dedi` 서버로 진행 시 지원 시간이 다소 소요될 수 있어, `Kubernetes` 배포 권장 (별도 가이드 준비 중)
     * 회사 로고는 KT가 아닌 경우만 이미지 등록
 3. 관리자가 검토를 통해 다음 단계 안내 또는 신청서 보완을 위해 반려처리 진행합니다.
