@@ -1,4 +1,6 @@
-# GenieLabs AI API 배포 프로세스
+[GenieLabs](https://genielabs.ai) 사용자라면 누구나 AI API Provider가 될 수 있습니다.
+
+배포 프로세스는 아래를 참고해주세요. (문의: genielabs@kt.com)
 > API 개발 -> API 등록 -> API 엔진 구축 및 G/W 연동 -> API 명세 작성 -> API 배포
 
 ## Step 1️⃣. API 개발
@@ -63,14 +65,13 @@
   - Free Trial
   - API 외부 URL로 이동: GenieLabs에서 API를 제공하지 않고, 소개글만 제공하고자 하는 경우 외부 URL을 이용
 
-(예시 화면)
-
 
 
 2. 명세 등록 시, 관리자가 확인 후 승인 또는 반려합니다.
 
 ## Step 5️⃣. API 배포
-명세 작성이 승인된 API는 배포로 표시되며, AI Eco Space에 해당 API가 노출됩니다.
+명세 작성이 승인된 API는 `API 배포` 로 표시되며, [AI Eco Space](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
+
 
 
 ## (참고) GenieLabs REST API Endpoint Naming Convention + API 식별자 표기법
