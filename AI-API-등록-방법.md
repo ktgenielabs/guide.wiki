@@ -4,66 +4,62 @@
 > API 개발 -> API 등록 -> API 엔진 구축 및 G/W 연동 -> API 명세 작성 -> API 배포
 
 ## Step 1️⃣. API 개발
-아래 유의사항을 참고하여 GenieLabs용 API 개발 및 규격서를 준비합니다.
+💻 아래 유의사항을 참고하여 GenieLabs용 API 개발 및 규격서를 준비합니다.
 
 * URL Rules
   * `GenieLabs REST API Endpoint Naming Convention` (아래 참고) 을 따를 것
-* 연동 요청형식(`Content-Type application/json`) 명시
-  * XML 등 별도 형식 필요시 사전 협의 필요
-* `Request`/`Response` 파라미터 규격
-  * mandatory, optional 구분 필수
-  * 내용에 맞지 않는 자료형으로 개발 지양 (ex. 문자열은 String, 숫자는 Number Type 등 사용)
-  * JSON 응답의 Key 명칭 (ex. Text text textArea TextMessage inputValue 등) 변경 지양
-  * JSON 응답의 Value 데이터 타입(ex. String Number 등) 변경 지양
-  * 문자열 인코딩은 UTF-8 사용
-* 서버 응답 결과 코드 (⚠ **G/W와 연동검토(혹은 연동개발) 중 응답결과 임의 수정 지양**)
-  * Name: `code`
-    * Type: Int
-    * Description
-      * 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달
-  * Name: `message`
-    * Type: String
-    * Description
-      * 에러인 경우 에러 내용 전달
-  * (해당 사항인 경우) Name: `total_token_count`
-    * Type: int
-    * Description
-      * 미터링을 위해 사용할 최종 값
-* 샘플 테스트 자체 진행
-  * 성공, 실패, 예외 등 다양한 케이스에 대해 테스트 및 해당 결과 저장
+* 연동 요청형식 `Content-Type application/json` 권장 (XML 등 별도 형식 필요시 협의 필요)
 * G/W의 연동을 위해 `http Restful` 형태로 처리
   * URL/URI에 식별 값(id 등) 활용 가능 ⭕
   * http GET 전송 방식(ex, `http://localhost/example?user=id&arrList=%EB%AF...`)으로 데이터를 담아 G/W에 POST로 전송 불가 ❌
   * TCP 소켓을 활용한 별도 처리 필요 시 협의 필요
+* `Request`/`Response` 파라미터 규격
+  * mandatory, optional 구분 필수
+  * 내용에 맞지 않는 자료형으로 개발 지양 👉 문자열은 String, 숫자는 Number Type 사용
+  * JSON 응답의 Key 명칭(Text, text, textArea, TextMessage, inputValue 등) 변경 지양
+  * JSON 응답의 Value 데이터 타입(String, Number 등) 변경 지양
+  * 문자열 인코딩은 UTF-8 사용
+* Response 결과 코드 (⚠ **G/W와 연동검토(혹은 연동개발) 중 응답결과 임의 수정 지양**)
+  * Name: `code`
+    * Type: Int
+    * 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달
+  * Name: `message`
+    * Type: String
+    * 에러인 경우 에러 내용 전달
+  * (해당하는 경우) Name: `total_token_count`
+    * Type: int
+    * 미터링을 위해 사용할 최종 값
+* 사전 샘플 테스트 진행 필수
+  * 성공, 실패, 예외 등 다양한 케이스에 대해 테스트 및 해당 결과 공유 필요
 
 ## Step 2️⃣. API 등록
 1. [GenieLabs](genielabs.ai/accout/login) 회원가입 및 로그인 후 [Developer Console > API Provider > API 등록](https://genielabs.ai/console/provider/status)을 통해 신청합니다.
 2. API 등록 신청 페이지를 작성 후 등록 신청합니다. 
-  * `Dedi` 서버로 진행 시 지원 시간이 다소 소요될 수 있어, `Kubernetes` 배포 권장 (별도 가이드 준비 중)
-  * 회사 로고는 KT가 아닌 경우만 이미지 등록
+    * `Dedi` 서버로 진행 시 지원 시간이 다소 소요될 수 있어, `Kubernetes` 배포 권장 (별도 가이드 준비 중)
+    * 회사 로고는 KT가 아닌 경우만 이미지 등록
 3. 관리자가 검토를 통해 다음 단계 안내 또는 신청서 보완을 위해 반려처리 진행합니다.
 
 ## Step 3️⃣. API 엔진 구축 및 G/W 연동
 1. GenieLabs `Kubernetes` 또는 Dedi 서버에 API 구축 완료 후 아래 정보를 G/W 담당자에게 제출합니다.
-  - API 엔진을 호출할 Endpoint 서버 IP, 포트 또는 URL 전달
-  - API 자체 테스트 결과 전달
-    - 성공, 실패, 예외 등 다양한 케이스에 대한 테스트 진행 결과 전달
-    - 호출 명령어 or 테스트 스크립트 전달 (필요 시 샘플 데이터도 함께 전달)
+    - API 엔진을 호출할 Endpoint 서버 IP, 포트 또는 URL 전달
+    - API 자체 테스트 결과 전달
+      - 성공, 실패, 예외 등 다양한 케이스에 대한 테스트 진행 결과 전달
+      - 호출 명령어 or 테스트 스크립트 전달 (필요 시 샘플 데이터도 함께 전달)
 2. G/W 연동이 완료되면 최종 호출 테스트를 진행합니다.
 3. 호출 테스트까지 완료된 API는 [Developer Console > API Provider > API 등록현황](https://genielabs.ai/console/provider/status)에서 API 명세 작성 단계를 진행합니다.
 
 ## Step 4️⃣. API 명세 작성
 1. 구축이 완료된 API에 대해 상세 명세를 작성합니다.
-  - `API 식별자`: 아래 `API 식별자 표기법`을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
-  - API 요약: AI Eco Space에서 API 노출 시 한 문장으로 표현되는 문구 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
-  - API 소개: 서비스 개요, 특징, 활용 사례 등을 구체적으로 서술
-  - API 사용방법(Tutorial): API 사용을 위한 request/response 파라미터 등에 대해 상세하게 설명
-  - API 상세, Request Header, Request Body, Response Header, Response Body
-    - Request Header는 고정
-    - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
-    - 해당 값 기반으로 Free Trial에서 API 테스트가 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
-  - Free Trial
-  - API 외부 URL로 이동: GenieLabs에서 API를 제공하지 않고, 소개글만 제공하고자 하는 경우 외부 URL을 이용
+    - `API 식별자`: 아래 `API 식별자 표기법`을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
+    - API 요약: AI Eco Space에서 API 노출 시 한 문장으로 표현되는 문구 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
+    - API 소개: 서비스 개요, 특징, 활용 사례 등을 구체적으로 서술
+    - API 사용방법(Tutorial): API 사용을 위한 request/response 파라미터 등에 대해 상세하게 설명
+    - API 상세, Request Header, Request Body, Response Header, Response Body
+      - Request Header는 고정
+      - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
+      - 해당 값 기반으로 Free Trial에서 API 테스트가 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
+    - Free Trial
+    - API 외부 URL로 이동: GenieLabs에서 API를 제공하지 않고, 소개글만 제공하고자 하는 경우 외부 URL을 이용
 
 
 
@@ -79,19 +75,13 @@
 📃 규칙
 
 1. API을 호출하기 위한 `url`의 path와 GenieLabs에서 사용하는 `API 식별자`는 “회사명”, “카테고리”, “api이름” 등의 3가지 값으로 구성
-- 만약, 2-depth 이상의 카테고리가 필요하다면, ‘-’를 이용하여 표현할 수 있음. 예시: ‘vision’ 의 ‘digital-health’ ➡ ‘vision-digital-health’
-
+    > 만약, 2-depth 이상의 카테고리가 필요하다면, ‘-’를 이용하여 표현할 수 있음. 예시: ‘vision’ 의 ‘digital-health’ ➡ ‘vision-digital-health’
 2. “회사명”, “카테고리”, “api이름” 각각은 50글자를 넘을 수 없음
-
 3. “회사명”, “카테고리”, “api이름” 각각은 소문자, 숫자, ‘-’ 만 사용하여 표기
-
 4. `API 식별자`는 `{회사명}_{카테고리}_{api이름}` 으로 구성
-
 5. `url`의 path는 `{회사명}/{카테고리}/{api이름}` 으로 구성
-
 6. KT API인 경우, 아래 카테고리 중 하나를 선택
-- `voice`, `nlp`, `vision`, `industry`, `network`, `miscellaneous`
-
+    > `voice`, `nlp`, `vision`, `industry`, `network`, `miscellaneous`
 7. 그 외 API인 경우, 임의로 정의 가능하나, 아래 카테고리 중 선택하는 것을 권장함
 * (kt) voice, nlp, vision, industry, network
 * (paper with code) medical, methodology, time series, graphs, playing games, audio, computer code, adversarial, reasoning, music, miscellaneous
