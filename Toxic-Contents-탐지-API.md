@@ -15,15 +15,29 @@
     |  `x-client-timestamp` | String (**필수**)    | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) |
     |  `x-client-signature` | String (**필수**)    | Signature 값 (genielabs에서 발급받은 client-id와 client-secret으로 생성)<br>([참고.AI API 사용방법](https://github.com/ktgenielabs/guide/wiki/AI-API-사용-방법)) |
 
-- Request Body (`JSON` 객체)
-
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `id`  | String (선택)| 이 request의 구분자, 값이 있는 경우 응답에 동일한 id를 리턴 |
-    |  `user_id`  | String (**필수**)| API 호출하는 user 구분 정보 ("NIPA") |
-    |  `data`  | JSON Array (**필수**)| 감정 분석할 텍스트 데이터 (1~500자) |
-    |  `top_n` | Number (선택)    | 감정 표현부 추출 개수 (0~5, default:0) |
-
+- Request Body (`JSON` 객체)<table>
+    <tr>
+      <td colspan="2"><b>Name</td>
+      <td><b>Type</td>
+      <td><b>Description</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>user_id</code></td>
+      <td>String (<b>필수</b>)</td>
+      <td>API 호출하는 user 구분 정보 ("NIPA")</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>data</code></td>
+      <td>JSON Array (필수)</td>
+      <td>요청할 텍스트 배열</td>
+    </tr>
+    <tr>
+      <td rowspan="3"></td>
+      <td><code>sentence</code></td>
+      <td>String (<b>필수</b>)</td>
+      <td>Toxic 판별 대상 문장 (글자수: 1~512)</td>
+    </tr>
+    </table>
 
 ## Response
 - Status Code
@@ -34,14 +48,39 @@
     |  `401`  | 권한 없음 |
     |  `500`  | 시스템 에러 |
 
-- Response Body (`JSON` 객체)
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `emotion`  | String | 감정 분석 결과: anger, neutral |
-    |  `confidences` | JSON | anger과 neutral에 대한 점수를 float 값으로 제공 |
-    |  `expressions`* | JSON | 감정 표현부의 문장 내 위치 정보: 단어 시작 인덱스 (start_offset), 단어 길이 (length) |
-
-    *Request의 `top_n`이 0 이면 전달하지 않음
+- Response Body (`JSON` 객체)<table>
+    <tr>
+      <td colspan="2"><b>Name</td>
+      <td><b>Type</td>
+      <td><b>Description</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>toxicCnt</code></td>
+      <td>Number (<b>필수</b>)</td>
+      <td>Toxic으로 판별된 문장수</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>result</code></td>
+      <td>JSON Array </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td rowspan="3"></td>
+      <td><code>sentence</code></td>
+      <td>String (<b>필수</b>)</td>
+      <td>Toxic 판별 대상 문장</td>
+    </tr>
+    <tr>
+      <td><code>label</code></td>
+      <td>String (<b>필수</b>)</td>
+      <td>Toxic 판별 결과 ("normal", "toxic")</td>
+    </tr>
+    <tr>
+      <td><code>confidence</code></td>
+      <td>JSON (<b>필수</b>)</td>
+      <td>각 클래스에 대한 confidence score ("normal", "toxic")</td>
+    </tr>
+    </table>
 
 ## Sample
 ### Request
@@ -50,7 +89,7 @@
    curl -k --header 'x-client-key: {client-key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
-	-d '{"text" : "아까부터 화가 나서 미치겠는데, 어떻게 하지?", "top_n" : 3 }' https://aiapi.genielabs.ai/kt/nlp/emotion-analysis
+	-d '{"user_id" : "NIPA", "data" : [{"sentence" : "집도 없는 새끼가 무슨 차를 사냐?"}, {"sentence" : "와 진짜 잘한다. 우리나라에 그런 선수가 있다니 행복하네요."}]}' https://aiapi.genielabs.ai/kt/nlp/toxic-classifier
    ```
 - python 사용 시,
    ``` python
@@ -64,7 +103,7 @@
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
-   body = json.dumps({"text": "아까부터 화가 나서 미치겠는데, 어떻게 하지?", "top_n": 3}) 
+   body = json.dumps({"user_id" : "NIPA", "data": [{"sentence" : "집도 없는 새끼가 무슨 차를 사냐?"}, {"sentence" : "와 진짜 잘한다. 우리나라에 그런 선수가 있다니 행복하네요."}]) 
    response = requests.post(url, data=body, headers=headers, verify=False)
    if response.status_code == 200:
        try:
@@ -80,16 +119,15 @@
 {
   "code":"200",
   "message":"Success",
-  "text": "아까부터 화가 나서 미치겠는데, 어떻게 하지?",
-  "result": {
-    "emotion": "anger", 
-    "confidences": { "anger": 1.4227, "neutral": -1.9582 },
-    "expressions": [
-      { "start_offset":6, "length":2 },
-      { "start_offset":9, "length":2 },
-      { "start_offset":11, "length":5 }
-    ]
-  }
+  "toxic_count": 1,
+  "result": [
+    {"sentence": "집도 없는 새끼가 무슨 차를 사냐?", 
+    "label": "toxic" 
+    "confidences": { "normal": 0.0, "toxic": 1.0 }},
+    {"sentence": "와 진짜 잘한다. 우리나라에 그런 선수가 있다니 행복하네요.", 
+    "label": "normal" 
+    "confidences": { "normal": 1.0, "toxic": 0.0 }}
+  ]
 }
 ```
 
