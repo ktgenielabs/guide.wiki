@@ -25,7 +25,7 @@ sudo docker tag SOURCE_IMAGE:TAG HARBOR_ADDRESS/PROJECT_NAME/IMAGE:TAG
 sudo docker push HARBOR_ADDRESS/PROJECT_NAME/IMAGE:TAG
 ```
 
-* `Harbor` 정보 담당자에게 문의 (✉ hayeong.jeon@kt.com)
+* `Harbor` 정보 담당자에게 문의 (✉ genielabs@kt.com)
 * 이미지 push 후 도커 이미지명/태그명/API 사용 포트 담당자에게 공유
 * 폴더 마운트 필요 시, 필요한 용량 및 디렉토리 위치를 함께 전달
 * 기타 옵션 필요 시, 별도 협의
