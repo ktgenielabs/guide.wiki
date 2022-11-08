@@ -17,3 +17,4 @@
 - [구문분석 API](https://github.com/ktgenielabs/guide/wiki/%EA%B5%AC%EB%AC%B8%EB%B6%84%EC%84%9D-API)
 - [Paraphrasing API](https://github.com/ktgenielabs/guide/wiki/Paraphrasing-API)
 - [사투리 스타일 변환 API](https://github.com/ktgenielabs/guide/wiki/%EC%82%AC%ED%88%AC%EB%A6%AC-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%B3%80%ED%99%98-API)
+- [Toxic Contents 탐지 API](https://github.com/ktgenielabs/guide/wiki/%EC%82%AC%ED%88%AC%EB%A6%AC-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%B3%80%ED%99%98-API)
