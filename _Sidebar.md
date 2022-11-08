@@ -7,6 +7,7 @@
 - [AI API 신청 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95)
 - [AI API 사용 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 - [AI API 등록 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EB%B2%95)
+   - [Kubernetes 배포 가이드](https://github.com/ktgenielabs/guide/wiki/Kubernetes-%ED%99%98%EA%B2%BD%EC%9D%84-%EC%9C%84%ED%95%9C-API-%EB%8F%84%EC%BB%A4-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 #### 초거대 AI API 사용 가이드
 - [감정분류(화남 인지) API](https://github.com/ktgenielabs/guide/wiki/%EA%B0%90%EC%A0%95%EB%B6%84%EB%A5%98(%ED%99%94%EB%82%A8-%EC%9D%B8%EC%A7%80)-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
