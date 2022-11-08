@@ -47,21 +47,35 @@
       - 성공, 실패, 예외 등 다양한 케이스에 대한 테스트 진행 결과 전달
       - 호출 명령어 or 테스트 스크립트 전달 (필요 시 샘플 데이터도 함께 전달)
 2. G/W 연동이 완료되면 최종 호출 테스트를 진행합니다.
-3. 호출 테스트까지 완료된 API는 [Developer Console > API Provider > API 등록현황](https://genielabs.ai/console/provider/status)에서 API 명세 작성 단계를 진행합니다.
+3. 호출 테스트까지 완료된 API는 API 명세 작성 단계를 진행합니다.
 
 ## Step 4️⃣. API 명세 작성
 1. 구축이 완료된 API에 대해 상세 명세를 작성합니다.
-    - `API 식별자`: 아래 `API 식별자 표기법`을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
+    > [Developer Console > API Provider > API 등록현황](https://genielabs.ai/console/provider/status)
+
+
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B81.png" width="500"/></p>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B82.png" width="500"/></p>
+    </td>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B83.png" width="500"/></p>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B84.png" width="500"/></p>
+    </td>
+  </tr>
+</table>
+
+    - API 식별자: 아래 API 식별자 표기법을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
     - API 요약: AI Eco Space에서 API 노출 시 한 문장으로 표현되는 문구 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
     - API 소개: 서비스 개요, 특징, 활용 사례 등을 구체적으로 서술
     - API 사용방법(Tutorial): API 사용을 위한 request/response 파라미터 등에 대해 상세하게 설명
     - API 상세, Request Header, Request Body, Response Header, Response Body
       - Request Header는 고정
       - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
-      - 해당 값 기반으로 Free Trial에서 API 테스트가 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
-    - Free Trial
-    - API 외부 URL로 이동: GenieLabs에서 API를 제공하지 않고, 소개글만 제공하고자 하는 경우 외부 URL을 이용
-
+      - 해당 값 기반으로 Free Trial에서 API 호출이 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
+    - API 외부 URL로 이동: 외부 URL의 소개글만 제공하고자 하는 경우 (해당 링크로 바로 이동)
 
 
 2. 명세 등록 시, 관리자가 확인 후 승인 또는 반려합니다.
