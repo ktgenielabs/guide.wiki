@@ -20,10 +20,10 @@
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
     |  `user_id`  | String (**필수**)| API 호출하는 User 구분 정보 ("NIPA") |
-    |  `ret_sentences` | Number (선택)    | 데이터 증강 개수 |
+    |  `ret_sentences` | Number (선택)    | 데이터 증강 개수(최대 50개) |
     |  `diversity` | String (선택)    | 생성되는 문장의 유사도 ("1": 변화정도 적게, "2": 변화정도 보통, "3": 변화정도 크게) |
     |  `domain` | String (선택)    | 요청할 서비스 분야 ("1": 발화, "2": 신문기사, "3": 기타) |
-    |  `data` | String Array (**필수**)    | 데이터 증강 요청할 문장 (1~500자) |
+    |  `data` | String Array (**필수**)    | 데이터 증강 요청할 문장 (최대 10개, 1~256자) |
 
 
 ## Response
