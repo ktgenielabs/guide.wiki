@@ -67,15 +67,15 @@
   </tr>
 </table>
 
-    - API 식별자: 아래 API 식별자 표기법을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
-    - API 요약: AI Eco Space에서 API 노출 시 한 문장으로 표현되는 문구 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
-    - API 소개: 서비스 개요, 특징, 활용 사례 등을 구체적으로 서술
-    - API 사용방법(Tutorial): API 사용을 위한 request/response 파라미터 등에 대해 상세하게 설명
-    - API 상세, Request Header, Request Body, Response Header, Response Body
-      - Request Header는 고정
-      - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
-      - 해당 값 기반으로 Free Trial에서 API 호출이 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
-    - API 외부 URL로 이동: 외부 URL의 소개글만 제공하고자 하는 경우 (해당 링크로 바로 이동)
+- API 식별자: 아래 API 식별자 표기법을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
+- API 요약: AI Eco Space에서 API 노출 시 한 문장으로 표현되는 문구 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
+- API 소개: 서비스 개요, 특징, 활용 사례 등을 구체적으로 서술
+- API 사용방법(Tutorial): API 사용을 위한 request/response 파라미터 등에 대해 상세하게 설명
+- API 상세, Request Header, Request Body, Response Header, Response Body
+  - Request Header는 고정
+  - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
+  - 해당 값 기반으로 Free Trial에서 API 호출이 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
+- API 외부 URL로 이동: 외부 URL의 소개글만 제공하고자 하는 경우 (해당 링크로 바로 이동)
 
 
 2. 명세 등록 시, 관리자가 확인 후 승인 또는 반려합니다.
