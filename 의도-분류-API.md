@@ -120,9 +120,9 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. [의�
   "resultMsg": "OK", 
   "message": "보험료 입금 계좌 알려줘", 
   "intents": [
-    {"resultCode": "200", "resultMsg": "OK", "name": "IB_상담사연결_보험계약대출상담보험조회기타_입금사항안내", "score": 0.5810589, "rank": 1}, 
-    {"resultCode": "200", "resultMsg": "OK", "name": "IB_납입_보험료_보험료납입", "score": 0.2535409, "rank": 2}, 
-    {"resultCode": "200", "resultMsg": "OK", "name": "IB_상담사연결_보험료납입및정보변경_보험료납입", "score": 0.103726014, "rank": 3}
+    {"name": "IB_상담사연결_보험계약대출상담보험조회기타_입금사항안내", "score": 0.5810589, "rank": 1}, 
+    {"name": "IB_납입_보험료_보험료납입", "score": 0.2535409, "rank": 2}, 
+    {"name": "IB_상담사연결_보험료납입및정보변경_보험료납입", "score": 0.103726014, "rank": 3}
   ]
 }
 ```
