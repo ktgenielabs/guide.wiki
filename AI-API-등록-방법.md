@@ -7,11 +7,11 @@
 💻 아래 유의사항을 참고하여 GenieLabs용 API 개발 및 규격서를 준비합니다.
 
 * URL Rules
-  * `GenieLabs REST API Endpoint Naming Convention` (아래 참고) 을 따를 것
+  * [GenieLabs REST API Endpoint Naming Convention](##-참고-genielabs-rest-api-endpoint-naming-convention) 참고
 * 연동 요청형식 `Content-Type application/json` 권장 (XML 등 별도 형식 필요시 협의 필요)
 * G/W의 연동을 위해 `http Restful` 형태로 처리
-  * URL/URI에 식별 값(id 등) 활용 가능 ⭕
-  * http GET 전송 방식(ex, `http://localhost/example?user=id&arrList=%EB%AF...`)으로 데이터를 담아 G/W에 POST로 전송 불가 ❌
+  * 지원예시: URL/URI에 식별 값(id 등) 활용 가능
+  * 미지원 예시: http GET 전송 방식(ex. `http://localhost/example?user=id&arrList=%EB%AF...`)으로 데이터를 담아 POST로 전송 불가
   * TCP 소켓을 활용한 별도 처리 필요 시 협의 필요
 * `Request`/`Response` 파라미터 규격
   * mandatory, optional 구분 필수
@@ -20,15 +20,13 @@
   * JSON 응답의 Value 데이터 타입(String, Number 등) 변경 지양
   * 문자열 인코딩은 UTF-8 사용
 * Response 결과 코드 (⚠ **G/W와 연동검토(혹은 연동개발) 중 응답결과 임의 수정 지양**)
-  * Name: `code`
-    * Type: Int
-    * 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달
-  * Name: `message`
-    * Type: String
-    * 에러인 경우 에러 내용 전달
-  * (해당하는 경우) Name: `total_token_count`
-    * Type: int
-    * 미터링을 위해 사용할 최종 값
+
+    | Name | Type | Description|
+    |------|------|------------|
+    |`code`| Int  | 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달|
+    |`message`|String|에러인 경우 에러 내용 전달|
+    |`total_token_count`|Int|token count가 필요한 경우, 미터링을 위해 사용할 최종 값을 전달|
+
 * 사전 샘플 테스트 진행 필수
   * 성공, 실패, 예외 등 다양한 케이스에 대해 테스트 및 해당 결과 공유 필요
 
@@ -85,7 +83,7 @@
 
 
 
-## (참고) GenieLabs REST API Endpoint Naming Convention + API 식별자 표기법
+## (참고) GenieLabs REST API Endpoint Naming Convention
 
 📃 규칙
 
