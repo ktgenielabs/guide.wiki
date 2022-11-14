@@ -3,6 +3,14 @@
 배포 프로세스는 아래를 참고해주세요. (문의: genielabs@kt.com)
 > API 개발 -> API 등록 -> API 엔진 구축 및 G/W 연동 -> API 명세 작성 -> API 배포
 
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%93%B1%EB%A1%9D%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4.png" width="500"/></p>
+    </td>
+  </tr>
+</table>
+
 ## Step 0️⃣. API 개발
 💻 아래 유의사항을 참고하여 GenieLabs용 API 개발 및 규격서를 준비합니다.
 
@@ -76,6 +84,7 @@
 - API 상세
   - Request Header는 고정
   - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
+      - json 객체의 경우 'Object' Type을 선택
   - 해당 값 기반으로 Free Trial에서 API 호출이 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
 - API 외부 URL로 이동: 외부 URL의 소개글만 제공하고자 하는 경우 (해당 링크로 바로 이동)
 
