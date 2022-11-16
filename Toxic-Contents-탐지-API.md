@@ -28,8 +28,8 @@
     </tr>
     <tr>
       <td colspan="2"><code>data</code></td>
-      <td>JSON Array (필수)</td>
-      <td>요청할 텍스트 배열</td>
+      <td> List(JSON) (<b>필수</b>)</td>
+      <td>요청할 JSON 데이터 배열 ex. <code>[{"sentence": 문장1}, {"sentence": 문장2}]</code> </td>
     </tr>
     <tr>
       <td rowspan="3"></td>
@@ -61,7 +61,7 @@
     </tr>
     <tr>
       <td colspan="2"><code>result</code></td>
-      <td>JSON Array </td>
+      <td> List(JSON) </td>
       <td> </td>
     </tr>
     <tr>
