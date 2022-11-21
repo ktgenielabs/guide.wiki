@@ -2,7 +2,7 @@
 
 AI API 사용을 위해서는 Genielabs 내 Developer Console > My Key 에서 `client-id`, `client-key`, `client-secret`을 발급받아야 합니다.
 
-## Rest API 공통 Header
+## AI API 공통 헤더
 
 - Request Header
 
@@ -11,17 +11,21 @@ AI API 사용을 위해서는 Genielabs 내 Developer Console > My Key 에서 `c
 |`x-client-key`      | 클라이언트에게 발급된 client-key |
 |`x-auth-timestamp`  | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) (KST) |
 |`x-client-signature`| Signature 값 (client-id, client-secret, timestamp로 생성)|
-|`Content-Type`      | Application (JSON, Body 파라미터는 각 API 설명서 참고)  |
+|`Content-Type`      | Application/json  |
 
 - Response Header
 
 |       Name         | Description |
 | ------------------ | ----------- |
-|`Content-Type`      | Application (JSON, Body 상세 내용은 각 API 설명서 참고)|
+|`Content-Type`      | Application/json|
+|`Trx-Id`            | API 호출 시 생성된 Transaction ID|
 
 ## AI API 인증 상세
 
-GenieLabs API는 발급받은 `client-id` 값과 `timestamp` (KST 기준)를 이용하여 `signature` 값을 생성하고, 이를 활용하여 인증을 수행합니다. `timestamp`와 `signature` 값은 호출 시 마다 생성되어야 하며, `timestamp`와 호출 시점의 시간차가 1분 이내여야 합니다.
+GenieLabs API는 발급받은 `client-id` 값과 `timestamp` (KST 기준)를 이용하여 `signature` 값을 생성하고, 이를 활용하여 인증을 수행합니다.
+
+이 때 **`timestamp`와 `signature` 값은 호출 시 마다 생성**되어야 하며, `timestamp`와 호출 시점의 시간차가 1분 이내여야 합니다.
+
 
 ### 인증을 위한 값 (Genielabs에서 발급)
 
