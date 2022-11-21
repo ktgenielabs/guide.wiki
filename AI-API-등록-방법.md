@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td>
-      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%93%B1%EB%A1%9D%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4.png" width="500"/></p>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%93%B1%EB%A1%9D%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4_%EC%83%81%EC%84%B81.png" width="1000"/>
     </td>
   </tr>
 </table>
@@ -40,11 +40,13 @@
   * 성공, 실패, 예외 등 다양한 케이스에 대해 테스트 및 해당 결과 공유 필요
 
 ## Step 1️⃣. API 등록
+
 1. [GenieLabs](genielabs.ai/accout/login) 회원가입 및 로그인 후 [Developer Console > API Provider > API 등록](https://genielabs.ai/console/provider/status)을 통해 신청합니다.
 2. API 등록 신청 페이지를 작성 후 등록 신청합니다. 
     * 이용 범위와 상관 없이 API 리스트는 AI Eco Space에 노출되며, 범위에 따라 상세조회, API 사용 신청 권한이 설정됨
     * API Serving 환경이 별도로 구축되어 있는 경우, `Dedi`로 표기 후 기타 요청사항에 연동 필요한 API 서버 정보 기입
-    * API Serving 환경 구축이 필요한 경우, `Kubernetes` 배포 권장
+    * API Serving 환경 구축이 필요한 경우, `Dedi` 또는 `Kubernetes` 환경 신청
+      * `Kubernetes` 배포 권장
         👉 [Kubernetes 배포 가이드](https://github.com/ktgenielabs/guide/wiki/Kubernetes-%ED%99%98%EA%B2%BD%EC%9D%84-%EC%9C%84%ED%95%9C-API-%EB%8F%84%EC%BB%A4-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%9D%B4%EB%93%9C)
     * 회사 로고는 KT가 아닌 경우만 이미지 등록
 3. 관리자가 검토를 통해 다음 단계 안내 또는 신청서 보완을 위해 반려처리 진행합니다.
@@ -84,7 +86,7 @@
 - API 상세
   - Request Header는 고정
   - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
-      - json 객체의 경우 'Object' Type을 선택
+      - json 객체의 경우 `Object` Type을 선택
   - 해당 값 기반으로 Free Trial에서 API 호출이 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
 - API 외부 URL로 이동: 외부 URL의 소개글만 제공하고자 하는 경우 (해당 링크로 바로 이동)
 
