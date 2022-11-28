@@ -119,10 +119,10 @@
 {
   "code": "200", 
   "message": "Success", 
-  "input_token_count": 335, 
-  "completion_token_count": 33, 
-  "total_token_count": 368, 
-  "result": {"summary": "핸드폰 요금 납부 내역서를 요청하여 수납확인서를 팩스로 발송했다."}
+  "input_token_count": 45, 
+  "completion_token_count": 24, 
+  "total_token_count": 69, 
+  "result": {"summary": "고객이 청구서를 팩스로 받아보길 원하여 팩스로 발송해주었다."}
   "text" : "고객:예 그렇게 해주세요 상담사:그럼 고객님 현재 팩스 또는 메일로 받아보실 수가 있고요 어느 방법이 편리하십니까 고객:팩스로 보내주시고요"
 }
 ```
