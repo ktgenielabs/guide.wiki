@@ -69,9 +69,8 @@
       <td>입력 문장의 토큰 개수와 출력 문장의 토큰 개수의 합</td>
     </tr>
     <tr>
-      <td colspan="2"></td>
-      <td><code>text</code></td>
-      <td>String</td>
+      <td colspan="2"><code>text</code></td>
+      <td>String Array</td>
       <td>입력 문장</td>
     </tr>
     <tr>
