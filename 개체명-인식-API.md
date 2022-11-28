@@ -70,13 +70,10 @@
       <td>개체(사전명)</td>
     </tr>
     <tr>
-      <td rowspan="3"></td>
       <td><code>value</code></td>
       <td>String</td>
       <td>개체 판단 값</td>
     </tr>
-    <tr>
-      <td rowspan="3"></td>
       <td><code>word</code></td>
       <td>String</td>
       <td>입력 문장에서의 개체명으로 판단된 실제 텍스트</td>
