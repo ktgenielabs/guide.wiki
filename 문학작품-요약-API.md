@@ -19,7 +19,7 @@
 
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
-    |  `text`  | String (**필수**)| 상담대화 텍스트 |
+    |  `text`  | String (**필수**)| 문학작품 텍스트 |
     |  `beam_size` | Number (선택)    | Beam search 값 (1~10 범위, default=3) |
 
 
