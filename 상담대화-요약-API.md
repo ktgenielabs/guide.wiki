@@ -33,15 +33,54 @@
     |  `500`  | 시스템 에러 |
 
 - Response Body
-    |   Name   |     Type        |            Description            |
-    | -------- | --------------- | --------------------------------- |
-    |  `code`  | Number | 결과 유형(200: 정상, 기타:오류) |
-    |  `message` | String | 결과 메시지 |
-    |  `input_token_count` | Number | 입력 문장의 토큰 개수 |
-    |  `completion_token_count` | Number | 출력 문장의 토큰 개수 |
-    |  `total_token_count` | Number | 입력 문장과 출력 문장의 토큰 개수 합 |
-    |  `text` | String | 입력 문장 |
-    |  `result` | JSON |  |
+    <table>
+    <tr>
+      <td colspan="2"><b>Name</td>
+      <td><b>Type</td>
+      <td><b>Description</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>code</code></td>
+      <td>Number</td>
+      <td>결과: 200(정상), 기타(오류)</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>message</code></td>
+      <td>String</td>
+      <td>결과 메시지</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>input_token_count</code></td>
+      <td>Number</td>
+      <td>입력 문장의 토큰 개수</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>completion_token_count</code></td>
+      <td>String</td>
+      <td>출력 문장의 토큰 개수</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>total_token_count</code></td>
+      <td>String</td>
+      <td>입력 문장의 토큰 개수와 출력 문장의 토큰 개수의 합</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>text</code></td>
+      <td>String</td>
+      <td>요청한 텍스트</td>
+    </tr>
+    <tr>
+      <td colspan="2"><code>result</code></td>
+      <td>JSON</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td rowspan="3"></td>
+      <td><code>summary</code></td>
+      <td>String</td>
+      <td>요약결과</td>
+    </tr>
+    </table>
 
 ## Sample
 ### Request
@@ -83,7 +122,7 @@
   "input_token_count": 335, 
   "completion_token_count": 33, 
   "total_token_count": 368, 
-  "result": {"summary": "핸드폰 요금 납부 내역서를 요청하여 수납확인서를 팩스로 발송했다.",}
+  "result": {"summary": "핸드폰 요금 납부 내역서를 요청하여 수납확인서를 팩스로 발송했다."}
   "text" : "고객:예 그렇게 해주세요 상담사:그럼 고객님 현재 팩스 또는 메일로 받아보실 수가 있고요 어느 방법이 편리하십니까 고객:팩스로 보내주시고요"
 }
 ```
