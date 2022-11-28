@@ -21,3 +21,6 @@
 - [Toxic Contents 탐지 API](https://github.com/ktgenielabs/guide/wiki/Toxic-Contents-%ED%83%90%EC%A7%80-API)
 - [상담대화 요약 API](https://github.com/ktgenielabs/guide/wiki/%EC%83%81%EB%8B%B4%EB%8C%80%ED%99%94-%EC%9A%94%EC%95%BD-API)
 - [문학작품 요약 API](https://github.com/ktgenielabs/guide/wiki/%EB%AC%B8%ED%95%99%EC%9E%91%ED%92%88-%EC%9A%94%EC%95%BD-API)
+- [뉴스 요약 API](https://github.com/ktgenielabs/guide/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-API)
+- [문법교정 API](https://github.com/ktgenielabs/guide/wiki/%EB%AC%B8%EB%B2%95%EA%B5%90%EC%A0%95-API)
+- [개체명 인식 API](https://github.com/ktgenielabs/guide/wiki/%EA%B0%9C%EC%B2%B4%EB%AA%85-%EC%9D%B8%EC%8B%9D-API)
