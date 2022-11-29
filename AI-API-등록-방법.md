@@ -84,7 +84,9 @@
 </table>
 
 - API 식별자: 아래 API 식별자 표기법을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
-- API 사용방법(Tutorial): API 사용 방법을 단계별로 상세하게 설명
+- API 사용방법(Tutorial)
+  - API 사용 방법을 단계별로 상세하게 설명
+  - **예시 샘플 코드 작성**
 - API 상세
   - Request Header는 [API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)에 따른 기본 고정 값 사용
   - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
