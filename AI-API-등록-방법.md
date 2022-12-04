@@ -14,7 +14,7 @@
 ## Step 0️⃣. API 개발
 💻 아래 유의사항을 참고하여 GenieLabs용 API 개발 및 규격서를 준비합니다.
 
-* URL Rules: [GenieLabs REST API Endpoint Naming Convention](#%EC%B0%B8%EA%B3%A0-genielabs-rest-api-endpoint-naming-convention) 참고
+* URL Rules: [GenieLabs REST API Endpoint Naming Convention](#%EC%B0%B8%EA%B3%A0-genielabs-rest-api-endpoint-naming-convention)
 * 연동 요청형식 `Content-Type application/json` 권장 (XML 등 별도 형식 필요시 협의 필요)
 * G/W의 연동을 위해 `http Restful` 형태로 처리
   * 지원예시: URL/URI에 식별 값(id 등) 활용 가능
@@ -22,11 +22,9 @@
   * TCP 소켓을 활용한 별도 처리 필요 시 협의 필요
 * `Request`/`Response` 파라미터 규격
   * mandatory, optional 구분 필수
-  * 내용에 맞지 않는 자료형으로 개발 지양
-  * * 문자열은 String, 숫자는 Number Type 사용
-  * JSON 응답의 Key 명칭(Text, text, textArea, TextMessage, inputValue 등) 변경 지양
-  * JSON 응답의 Value 데이터 타입(String, Number 등) 변경 지양
-  * 문자열 인코딩은 UTF-8 사용
+  * 내용에 맞지 않는 자료형으로 개발 지양 (문자열은 `String`, 숫자는 `Number` Type 사용)
+  * JSON 응답의 `Key` 명칭(Text, text, textArea, TextMessage, inputValue 등), `Value` 데이터 타입(String, Number 등) 변경 지양
+  * 문자열 인코딩은 `UTF-8` 사용
 * Response 결과 코드 (⚠ **G/W와 연동검토(혹은 연동개발) 중 응답결과 임의 수정 지양**)
 
     | Name | Type | Description|
@@ -35,8 +33,7 @@
     |`message`|String|에러인 경우 에러 내용 전달|
     |`total_token_count`|Int|token count가 필요한 경우, 미터링을 위해 사용할 최종 값을 전달|
 
-* 사전 샘플 테스트 진행 필수
-  * 성공, 실패, 예외 등 다양한 케이스에 대해 테스트 및 해당 결과 공유 필요
+* 성공, 실패, 예외 등 다양한 케이스에 대해 사전 샘플 테스트 진행하여 해당 결과 전달
 
 ## Step 1️⃣. API 등록
 
@@ -68,6 +65,14 @@
 ## Step 3️⃣. API 명세 작성
 1. 구축이 완료된 API에 대해 상세 명세를 작성합니다.
     > [Developer Console > API Provider > API 등록현황](https://genielabs.ai/console/provider/status)
+
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B8.PNG" width="1000"/>
+    </td>
+  </tr>
+</table>
 
 
 <table>
