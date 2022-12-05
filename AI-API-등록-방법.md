@@ -11,33 +11,43 @@
   </tr>
 </table>
 
-## Step 0️⃣. API 개발
+## 0️⃣. (사전 준비) API 개발
 💻 아래 유의사항을 참고하여 GenieLabs용 API 개발 및 규격서를 준비합니다.
 
-* URL Rules: [GenieLabs REST API Endpoint Naming Convention](#%EC%B0%B8%EA%B3%A0-genielabs-rest-api-endpoint-naming-convention)
-* 연동 요청형식 `Content-Type application/json` 권장 (XML 등 별도 형식 필요시 협의 필요)
+* URL Rules: [GenieLabs REST API Endpoint Naming Convention](#%EC%B0%B8%EA%B3%A0-genielabs-rest-api-endpoint-naming-convention) 
 * G/W의 연동을 위해 `http Restful` 형태로 처리
-  * 지원예시: URL/URI에 식별 값(id 등) 활용 가능
-  * 미지원 예시: http GET 전송 방식(ex. `http://localhost/example?user=id&arrList=%EB%AF...`)으로 데이터를 담아 POST로 전송 불가
+  * 지원 예시: URL/URI에 식별 값(id 등) 활용 가능
+  * 미지원 예시: http GET 전송 방식으로 데이터를 담아 POST로 전송 불가 (ex. `http://localhost/example?user=id&arrList=%EB%AF...`)
+  * 연동 요청형식은 `Content-Type application/json` 권장
   * TCP 소켓을 활용한 별도 처리 필요 시 협의 필요
-* `Request`/`Response` 파라미터 규격
+* `Request`/`Response` 파라미터 규격 Tips
   * mandatory, optional 구분 필수
-  * 내용에 맞지 않는 자료형으로 개발 지양 (문자열은 `String`, 숫자는 `Number` Type 사용)
+  * 내용에 맞는 자료형 사용 (ex. 문자열은 `String`, 숫자는 `Number` Type 사용)
   * JSON 응답의 `Key` 명칭(Text, text, textArea, TextMessage, inputValue 등), `Value` 데이터 타입(String, Number 등) 변경 지양
   * 문자열 인코딩은 `UTF-8` 사용
-* Response 결과 코드 (⚠ **G/W와 연동검토(혹은 연동개발) 중 응답결과 임의 수정 지양**)
-
+  * Response 결과 코드
     | Name | Type | Description|
     |------|------|------------|
     |`code`| Int  | 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달|
     |`message`|String|에러인 경우 에러 내용 전달|
     |`total_token_count`|Int|token count가 필요한 경우, 미터링을 위해 사용할 최종 값을 전달|
 
-* 성공, 실패, 예외 등 다양한 케이스에 대해 사전 샘플 테스트 진행하여 해당 결과 전달
+    * 성공, 실패, 예외 등 다양한 케이스에 대한 응답코드 정상 동작하는지 확인
+    * **G/W와 연동검토(혹은 연동개발) 중 응답결과 임의 수정 지양**
 
-## Step 1️⃣. API 등록
+## 1️⃣. API 등록
 
-1. [GenieLabs](genielabs.ai/accout/login) 회원가입 및 로그인 후 [Developer Console > API Provider > API 등록](https://genielabs.ai/console/provider/status)을 통해 신청합니다.
+1. [GenieLabs](genielabs.ai/accout/login) 회원가입 및 로그인 후 API 등록 버튼을 클릭합니다.
+    > [Developer Console > API Provider > API 등록](https://genielabs.ai/console/provider/status)
+
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%93%B1%EB%A1%9D.png" width="1000"/>
+    </td>
+  </tr>
+</table>
+
 2. API 등록 신청 페이지를 작성 후 등록 신청합니다. 
     * 이용 범위와 상관 없이 API 리스트는 AI Eco Space에 노출되며, 범위에 따라 상세조회, API 사용 신청 권한이 설정됨
     * `API 요약`에는 AI Eco Space 카드에 노출 될 한 문장 작성 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
@@ -47,11 +57,11 @@
       * `Kubernetes` 배포 권장
         👉 [Kubernetes 배포 가이드](https://github.com/ktgenielabs/guide/wiki/Kubernetes-%ED%99%98%EA%B2%BD%EC%9D%84-%EC%9C%84%ED%95%9C-API-%EB%8F%84%EC%BB%A4-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%9D%B4%EB%93%9C)
     * 회사 로고는 KT가 아닌 경우만 등록
-3. 관리자가 검토를 통해 다음 단계 안내 또는 신청서 보완을 위해 반려처리 진행합니다.
+3. 관리자가 검토 후 API 구축을 위해 다음 단계를 안내드립니다.
 
-## Step 2️⃣. API 엔진 구축 및 G/W 연동
-1. GenieLabs `Kubernetes` 또는 Dedi 서버에 API 구축 완료 후 아래 정보를 G/W 담당자에게 제출합니다.
-    - API 엔진을 호출할 Endpoint 서버 IP, 포트 또는 URL 전달
+## 2️⃣. API 엔진 구축 및 G/W 연동
+1. GenieLabs `Kubernetes` 또는 `Dedi` 서버에 API 구축이 완료되면, 아래 정보를 관리자에게 제출합니다.
+    - API 엔진을 호출할 Endpoint 서버 IP, 포트 또는 URL
       - | API Name | Dedi/K8S | IP(URL) | Port | Path | curl 명령어 | 샘플 데이터 | 비고 |
         |----------|----------|---------|------|------|-------------|------------|-----|
         | | Serving 방식 택1 | | | | | | |
@@ -62,7 +72,7 @@
 2. G/W 연동이 완료되면 최종 호출 테스트를 진행합니다.
 3. 호출 테스트까지 완료되면, API 명세 작성 단계를 진행합니다.
 
-## Step 3️⃣. API 명세 작성
+## 3️⃣. API 명세 작성
 1. 구축이 완료된 API에 대해 상세 명세를 작성합니다.
     > [Developer Console > API Provider > API 등록현황](https://genielabs.ai/console/provider/status)
 
@@ -102,8 +112,19 @@
 
 2. 명세 등록 시, 관리자가 확인 후 승인 또는 반려합니다.
 
-## Step 4️⃣. API 배포
+## 4️⃣. API 배포 완료
+
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/%EB%B0%B0%ED%8F%AC%EC%99%84%EB%A3%8C.png" width="1000"/>
+    </td>
+  </tr>
+</table>
+
 명세 작성이 승인된 API는 `API 배포` 로 표시되며, [AI Eco Space](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
+
+이후 Developer Console > API Provider > API 등록현황에서 자유롭게 명세서 수정이 가능합니다.
 
 
 
