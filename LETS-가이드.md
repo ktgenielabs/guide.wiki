@@ -46,7 +46,7 @@ NLU 서비스를 개발하기 위한 프로젝트를 관리합니다. 학습데�
 2. 해당 학습데이터의 상세페이지로 이동합니다.​
 3. 해당 학습데이터를 삭제합니다.
 
-## 4. 학습 데이터 관리 – 생성
+## 4-1. 학습 데이터 관리 – 생성
 새로운 학습 데이터를 생성할 수 있습니다.​
 <img width="940" alt="image" src="https://user-images.githubusercontent.com/69575531/211466383-3ecfdbf1-5b67-4f78-8a85-0159137acb15.png">
 1. 생성할 학습 데이터 명칭 및 상세 설명을 입력합니다.
@@ -55,7 +55,7 @@ NLU 서비스를 개발하기 위한 프로젝트를 관리합니다. 학습데�
 새로운 학습데이터로 생성할 수 있습니다.​
 4. 입력된 정보를 기반으로 새로운 학습데이터를 생성합니다.
 
-## 4. 학습 데이터 관리 – 데이터 현황
+## 4-2. 학습 데이터 관리 – 데이터 현황
 선택된 학습데이터의 상세정보를 조회하고, 다양한 기능을 활용하여 학습데이터를 완성시켜 나갈 수 있습니다.​
 <img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/211466559-559517d4-f108-489e-8003-3bd496a3cb6e.png">
 1. 학습데이터의 기본정보를 조회 / 변경하거나 파일 다운로드 및 업로드 할 수 있습니다.​
@@ -64,14 +64,14 @@ NLU 서비스를 개발하기 위한 프로젝트를 관리합니다. 학습데�
 4. 해당 학습데이터에 사용될 레이블을 관리할 수 있습니다.​
 5. 데이터 증강 기능을 통해 유사한 문장들을 자동 생성합니다.​
 
-## 4. 학습 데이터 관리 – 데이터 보기 (의도 분류)​
+## 4-3. 학습 데이터 관리 – 데이터 보기 (의도 분류)​
 학습데이터를 직접 편집하고 레이블링 할 수 있습니다. ([의도 분류 설명 보기](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=22))​
 <img width="940" alt="image" src="https://user-images.githubusercontent.com/69575531/211466780-9477f600-e055-4571-a64d-d24fca2198c4.png">
 1. 그리드에서 텍스트 및 레이블을 직접 편집할 수 있습니다.​
 2. 한 줄 추가 또는 미리 작성된 문서를 업로드하여 추가할 수 있습니다. ( 텍스트 – 레이블 구조의 데이터만 가능 )​
 3. 수정된 학습데이터를 저장하여 실제 파일에 반영합니다.​
 
-## 4. 학습 데이터 관리 – 데이터 보기 (개체명 인식)​
+## 4-4. 학습 데이터 관리 – 데이터 보기 (개체명 인식)​
 개체명 인식 학습데이터의 레이블 클릭 시 태깅 툴을 활성화 합니다. ([개체명 인식 설명 보기](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=24))​
 <img width="942" alt="image" src="https://user-images.githubusercontent.com/69575531/211466869-9e3bf285-07c3-4c08-acf4-fd03e0a292ee.png">
 1. 텍스트 드래그 및 우클릭 하여 태깅할 수 있습니다.
@@ -79,13 +79,13 @@ NLU 서비스를 개발하기 위한 프로젝트를 관리합니다. 학습데�
 3. 태깅 내용을 학습데이터 그리드에 적용합니다. ​<br>
 태깅 후 그리드에서 [저장] 버튼을 통해 학습데이터에 반영할 수 있습니다.​
 
-## 4. 학습 데이터 관리 – 레이블 관리(의도 분류)​
+## 4-5. 학습 데이터 관리 – 레이블 관리(의도 분류)​
 의도를 등록하고 관리할 수 있습니다. 학습데이터에는 등록된 레이블만 설정 가능합니다.​
 <img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/211467023-ddec0492-c342-46e2-a101-82274a78f522.png">
 1. 파일 업로드 및 삭제 / 저장할 수 있습니다.
 2. 그리드에서 레이블 및 대표 예제를 편집할 수 있습니다.​
 
-## 4. 학습 데이터 관리 – 레이블 관리(개체명 인식)​
+## 4-6. 학습 데이터 관리 – 레이블 관리(개체명 인식)​
 개체명 인식 태깅에 사용할 태그를 관리할 수 있습니다.​
 <img width="937" alt="image" src="https://user-images.githubusercontent.com/69575531/211467119-da69ba99-917b-4d21-9299-7a109c628a08.png">
 1. 태깅 환경을 설정할 수 있습니다.
@@ -99,20 +99,20 @@ NLU 서비스를 개발하기 위한 프로젝트를 관리합니다. 학습데�
 2. 여러 개의 학습 실험을 체크하여 성능을 비교할 수 있습니다.​
 3. 실험 탐색 버튼을 통해 실험 시작 및 상세 리포트를 확인할 수 있습니다.​
 
-## 5. Experiments - 생성​
+## 5-1. Experiments - 생성​
 새로운 학습 실험을 생성할 수 있습니다.​
 <img width="937" alt="image" src="https://user-images.githubusercontent.com/69575531/211467286-a3bf8e9c-3a44-41a5-b1b6-31987d895e3a.png">
 1. ​​​학습 실험에 대한 설명을 입력할 수 있습니다.
 2. 등록되어 있는 엔진 및 학습데이터를 선택하여 새로운 학습 실험을 생성합니다.​
 ​
-## 5. Experiments – 학습 파라미터 확인 및 실험 실행​
+## 5-2. Experiments – 학습 파라미터 확인 및 실험 실행​
 학습 파라미터를 설정하고 학습을 실행합니다.​
 <img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/211467381-c6c4908a-107f-44c3-ba12-502cd6fb3cbe.png">
 1. 학습에 적용할 파라미터를 수정할 수 있습니다.
 2. 실험 상태에 따라 ‘학습 시작’, ‘학습 대기/학습 진행중’, ‘학습완료’ 등을 확인할 수 있습니다.​
 3. 해당 학습 인스턴스의 로그를 확인할 수 있습니다.
 
-## 5. Experiments – 실험 리포트
+## 5-3. Experiments – 실험 리포트
 완료된 학습 실험 리포트 및 성능테스트, 서비스 배포 등을 진행할 수 있습니다.​
 <img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/211467478-e32b76bf-4303-4776-bffe-70fb4ecb50c5.png">
 1. 학습 완료된 모델을 사용하여 성능 테스트(배치)를 진행할 수 있습니다.​
@@ -157,8 +157,8 @@ utterance | String (**필수**) | 대상 텍스트​
         ,"utterance" : "이번 달 행사하는 상품이 뭐지?"​
  }
 ```
-## 7. 서비스 API 호출 - Request​
-호출 예제 - 각 셋팅값을 사용자의 키에 맞게 설정 후 호출 (clientId, signature, timestamp, URL 등)​
+## 7-1. 서비스 API 호출 - Request​ (호출 예제)
+  각 셋팅값을 사용자의 키에 맞게 설정 후 호출 (clientId, signature, timestamp, URL 등)​
 1. curl(linux)
 ```
 curl -k --header 'clientId: {clientId}' 
@@ -190,8 +190,8 @@ else:​
     print(f"response.status_code: {response.status_code}\nresponse.text: {response.text}")​
 ```
 
-## 7. 서비스 API 호출 - Request​
-실제 호출 샘플​
+## 7-2. 서비스 API 호출 - Request​ (실제 호출 샘플​)
+
 1. curl(linux)
 ```
 curl -k --header 'clientId: b459a188-ac49-40f8-a8d7-1c5ba145fab' 
@@ -223,7 +223,7 @@ else:​
     print(f"response.status_code: {response.status_code}\nresponse.text: {response.text}")​
 ```
 
-## 7. 서비스 API 호출 - Request​
+## 7-3. 서비스 API 호출 - Request​ (JAVA 코드)
 timestamp 및 clientSignature 생성 JAVA 코드 (다른 언어 코드 필요 시, 담당자(jonghyuck.yoon@algograp.com)에게 문의해 주세요.)​
 ```java
 import java.text.SimpleDateFormat;​
@@ -260,7 +260,7 @@ import javax.crypto.spec.SecretKeySpec;​
     }​
 ```
 
-## 7. 서비스 API 호출 - Request​
+## 7-4. 서비스 API 호출 - Request​ (Python 코드)
 timestamp 및 clientSignature 생성 Python 코드 (다른 언어 코드 필요 시, 담당자(jonghyuck.yoon@algograp.com)에게 문의해 주세요.)​
 ```Python
 import hmac​
@@ -278,7 +278,7 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
     return hmac.new(secret_key, message, digestmod=hashlib.sha256).hexdigest()​
 ```
 
-## 7. 서비스 API 호출 - Response​
+## 7-5. 서비스 API 호출 - Response​
 사용자가 배포한 서비스 인스턴스를 호출하여 추론서비스를 요청할 수 있습니다.​
 1. 의도 분류​
 
