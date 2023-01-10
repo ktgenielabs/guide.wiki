@@ -315,6 +315,7 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
     <td>의도명 별 추론된 점수 값</td>
   </tr>
 </table>
+
 ```
 {​
     "resultCode": "0000",​
@@ -371,6 +372,7 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
     <td>개체명 인식 결과</td>
   </tr>
 </table>
+
 ```
 {​
     "resultCode": "0000",​
