@@ -5,7 +5,8 @@
   필수 항목 작성 후 담당자에게 메일로 제출해 주시면, 자체심사 후 계정 발급 메일을 발송해 드립니다.​<br>
    \- 필수 항목 : 사용자 성명, 연락처, 소속 기관, 사용 목적​
 
-  - LETS 담당자 메일 주소 : [jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)​​<br>
+  - LETS 담당자 메일 주소 : [jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)​​
+
   \* 메일 제목 예시) [KT MIDEUM LETS] 서비스 이용 신청
 
 * 계정 발급 및 로그인
@@ -13,7 +14,8 @@
   발급받으신 계정과 초기 비밀번호를 통해 LETS 로그인 가능합니다.​
 
 
-  - MI:DEUM LETS URL : https://aiapi.genielabs.ai/lets-kit​​<br>
+  - MI:DEUM LETS URL : https://aiapi.genielabs.ai/lets-kit​​
+
   \* 현재 가오픈 관련 인증서 이슈로 인해 크롬에서 접근 시 문제가 발생할 수 있습니다.​<br>
 \* 크롬 HTTPS 특정 도메인 비활성화 설정을 통해 정상 접근 가능합니다.<br>
   \* 엣지 등의 브라우저에서는 정상 접근 가능합니다.
