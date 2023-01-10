@@ -282,13 +282,39 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
 사용자가 배포한 서비스 인스턴스를 호출하여 추론서비스를 요청할 수 있습니다.​
 1. 의도 분류​
 
-Name | Type | Description​
----- | ---- | ---- 
-resultCode | String | 결과: 0000(정상), 기타(오류)
-result| String | 결과 메시지
-data | JSON Array | 
- | result | String | 의도명
- | confidence| float | 의도명 별 추론된 점수 값​
+<table>
+  <tr>
+    <th colspan="2">Name</th>
+    <th>Type</th>
+    <th>Description​</th>
+  </tr>
+  <tr>
+    <td colspan="2">resultCode</td>
+    <td>String</td>
+    <td>결과: 0000(정상), 기타(오류)</td>
+  </tr>
+  <tr>
+    <td colspan="2">result</td>
+    <td>String</td>
+    <td>결과 메시지</td>
+  </tr>
+  <tr>
+    <td colspan="2">data</td>
+    <td>JSON Array</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td rowspan="2"></td>
+    <td>result</td>
+    <td>String</td>
+    <td>의도명</td>
+  </tr>
+  <tr>
+    <td>confidence​</td>
+    <td>float</td>
+    <td>의도명 별 추론된 점수 값</td>
+  </tr>
+</table>
 ```
 {​
     "resultCode": "0000",​
@@ -312,13 +338,39 @@ data | JSON Array |
 
 1. 개체명 인식
 
-Name | Type | Description​
----- | ---- | ---- 
-resultCode | String | 결과: 0000(정상), 기타(오류)
-result| String | 결과 메시지
-data | JSON Array | 
- | utterence | String | 요청 텍스트
- | result | String | 개체명 인식 결과​
+<table>
+  <tr>
+    <th colspan="2">Name</th>
+    <th>Type</th>
+    <th>Description​</th>
+  </tr>
+  <tr>
+    <td colspan="2">resultCode</td>
+    <td>String</td>
+    <td>결과: 0000(정상), 기타(오류)</td>
+  </tr>
+  <tr>
+    <td colspan="2">result</td>
+    <td>String</td>
+    <td>결과 메시지</td>
+  </tr>
+  <tr>
+    <td colspan="2">data</td>
+    <td>JSON Array</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td rowspan="2"></td>
+    <td>utterence</td>
+    <td>String</td>
+    <td>요청 텍스트</td>
+  </tr>
+  <tr>
+    <td>result</td>
+    <td>String</td>
+    <td>개체명 인식 결과</td>
+  </tr>
+</table>
 ```
 {​
     "resultCode": "0000",​
