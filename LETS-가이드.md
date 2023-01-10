@@ -337,7 +337,7 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
 }​
 ```
 
-1. 개체명 인식
+2. 개체명 인식
 
 <table>
   <tr>
