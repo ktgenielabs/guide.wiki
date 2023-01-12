@@ -97,13 +97,13 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/emotion-analysis"
    headers = {
-        "x-client-key":"{apiKey}",
-        "x-client-signature":"{signature}",
-        "x-auth-timestamp": "{timestamp}"],
+        "x-client-key":f"{apiKey}",
+        "x-client-signature":f"{signature}",
+        "x-auth-timestamp": f"{timestamp}"],
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
-   body = json.dumps({"user_id" : "NIPA", "data": [{"sentence" : "집도 없는 새끼가 무슨 차를 사냐?"}, {"sentence" : "와 진짜 잘한다. 우리나라에 그런 선수가 있다니 행복하네요."}]) 
+   body = json.dumps({"user_id" : "NIPA", "data": [{"sentence" : "집도 없는 새끼가 무슨 차를 사냐?"}, {"sentence" : "와 진짜 잘한다. 우리나라에 그런 선수가 있다니 행복하네요."}]}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
    if response.status_code == 200:
        try:
