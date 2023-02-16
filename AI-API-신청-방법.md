@@ -1,6 +1,6 @@
 ✔ AI API 는 [GenieLabs](https://genielabs.ai/) 에서 신청 가능합니다. (문의: genielabs@kt.com)
 
-**  <신청 양식>**
+**<신청 양식>**
 - 신청 ID:
 - 사용 목적/용도:
 - 예상 사용 빈도:
