@@ -14,7 +14,7 @@
   발급받으신 계정과 초기 비밀번호를 통해 LETS 로그인 가능합니다.​
 
 
-  - MI:DEUM LETS URL : [https://aiapi.genielabs.ai/lets-kit](https://aiapi.genielabs.ai/lets-kit)
+  - Mi:dm LETS URL : [https://aiapi.genielabs.ai/lets-kit](https://aiapi.genielabs.ai/lets-kit)
 
   \* 현재 가오픈 관련 인증서 이슈로 인해 크롬에서 접근 시 문제가 발생할 수 있습니다.​<br>
 \* 크롬 HTTPS 특정 도메인 비활성화 설정을 통해 정상 접근 가능합니다.<br>
