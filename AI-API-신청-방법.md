@@ -1,5 +1,10 @@
 ✔ AI API 는 [GenieLabs](https://genielabs.ai/) 에서 신청 가능합니다. (문의: genielabs@kt.com)
 
+**  <신청 양식>**
+- 신청 ID:
+- 사용 목적/용도:
+- 예상 사용 빈도:
+
 ✔ KT 초거대 AI API 사용자는 별도로 드린 안내 메일을 참고해주세요.
 
 ## API Key 발급 방법
