@@ -1,7 +1,7 @@
 ## GenieLabs API 개발 가이드
 💻 아래 유의사항을 참고하여 GenieLabs API 개발 및 규격서를 준비합니다.
 
-* URL Rules: [GenieLabs REST API Endpoint Naming Convention](#%EC%B0%B8%EA%B3%A0-genielabs-rest-api-endpoint-naming-convention) 
+* URL Rules: [GenieLabs REST API Endpoint Naming Convention](https://github.com/ktgenielabs/guide/wiki/AI-API-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EB%B2%95#%EC%B0%B8%EA%B3%A0-genielabs-rest-api-endpoint-naming-convention) 
 
 * G/W의 연동을 위해 `http Restful` 형태로 처리
   * 지원 예시: URL/URI에 식별 값(id 등) 활용 가능
