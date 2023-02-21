@@ -13,11 +13,18 @@
   * mandatory, optional 구분 필수
   * 내용에 맞는 자료형 사용 (ex. 문자열은 `String`, 숫자는 `Number` Type 사용)
     * 문자열 인코딩은 `UTF-8` 사용
-  * `Response` 결과 코드 참고
+  * 성공, 실패, 예외 등 다양한 케이스에 대한 응답코드 정상 동작하는지 확인
+  * **G/W와 연동검토(혹은 연동개발) 중 응답결과 및 JSON 응답 파라미터 임의 수정 지양**
+
+* 엔진 상태 코드 및 메시지 Response에 추가
     | Name | Type | Description|
     |------|------|------------|
     |`code`| `Int`  | 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달|
     |`message`|`String`|에러인 경우 에러 내용 전달|
-    |`total_token_count`|`Int`(선택)|NLP 등 token count가 필요한 경우, 미터링을 위해 사용할 최종 값을 전달|
-    * 성공, 실패, 예외 등 다양한 케이스에 대한 응답코드 정상 동작하는지 확인
-  * **G/W와 연동검토(혹은 연동개발) 중 응답결과 및 JSON 응답 파라미터 임의 수정 지양**
+
+* API 미터링 정보 Response에 추가
+  * NLP API
+    | Name | Type | Description|
+    |------|------|------------|
+    |`total_token_count`|`Int`(선택)|미터링을 위해 사용할 token count 값을 전달|
+    * 예) 입/출력 데이터 토큰 개수의 합
