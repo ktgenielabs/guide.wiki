@@ -19,8 +19,8 @@
 
     |   Name   |     Type        |            Description            |
     | -------- | --------------- | --------------------------------- |
-    |  `message`  | String (**필수**)| 개체명 인식에 사용할 입력 문장 |
-
+    |  `serviceInstanceId`  | String (**필수**)| LETS를 통해 배된 서비스 ID (Max Length: 50, ex: "jfyduuw")|
+    |  `utterance`  | String (**필수**)| 개체명 인식에 사용할 입력 문장(Max Length: 500) |
 
 ## Response
 - Status Code
@@ -40,11 +40,11 @@
     </tr>
     <tr>
       <td colspan="2"><code>resultCode</code></td>
-      <td>Number</td>
-      <td>결과코드: 200(정상)</td>
+      <td>String</td>
+      <td>결과코드: "0000"(정상)</td>
     </tr>
     <tr>
-      <td colspan="2"><code>resultMsg</code></td>
+      <td colspan="2"><code>result</code></td>
       <td>String</td>
       <td>결과 메시지</td>
     </tr>
@@ -59,24 +59,20 @@
       <td>총 토큰 개수, 여기서는 입력 문장의 토큰 개수와 동일</td>
     </tr>
     <tr>
-      <td colspan="2"><code>entities</code></td>
+      <td colspan="2"><code>data</code></td>
       <td>JSON List</td>
       <td>다음으로 구성된 객체 리스트</td>
     </tr>
     <tr>
       <td rowspan="3"></td>
-      <td><code>entity</code></td>
+      <td><code>result</code></td>
       <td>String</td>
       <td>개체(사전명)</td>
     </tr>
     <tr>
-      <td><code>value</code></td>
+      <td><code>utterance</code></td>
       <td>String</td>
-      <td>개체 판단 값</td>
-    </tr>
-      <td><code>word</code></td>
-      <td>String</td>
-      <td>입력 문장에서의 개체명으로 판단된 실제 텍스트</td>
+      <td>요청 텍스트</td>
     </tr>
     </table>
 
@@ -87,7 +83,7 @@
    curl -k --header 'x-client-key: {client-key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
-	-d '{"text" : "서울에서 부산까지 택시비 오만원" }' https://aiapi.genielabs.ai/kt/nlp/named-entity-recognition
+	-d '{"serviceInstanceId" : "hma18it", "utterance":"이날 고립됐다가 강원도 소방서에 구조된 인원은 98명에 이른다." }' https://aiapi.genielabs.ai/kt/nlp/named-entity-recognition
    ```
 - python 사용 시,
    ``` python
@@ -101,7 +97,7 @@
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
-   body = json.dumps({"text" : "서울에서 부산까지 택시비 오만원"}) 
+   body = json.dumps({"serviceInstanceId" : "hma18it", "utterance":"이날 고립됐다가 강원도 소방서에 구조된 인원은 98명에 이른다."}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
    if response.status_code == 200:
        try:
@@ -115,28 +111,14 @@
 ### Response
 ``` json
 {
-  "resultCode": "200", 
-  "resultMsg": "Success", 
-  "message": "서울에서 부산까지 택시비 오만원"
-  "input_token_count": 15, 
-  "total_token_count": 15, 
-  "entities": 
-  [
-    {
-      "entity": "LOC",
-      "value": "서울",
-      "word": "서울"
-    },
-    {
-      "entity": "LOC",
-      "value": "부산",
-      "word": "부산"
-    },
-    {
-      "entity": "MNY",
-      "value": "50000원",
-      "word": "오만원"
-    }
+  "resultCode": "0000", 
+  "result": "Execute Service Instance Success!", 
+  "input_token_count": 20, 
+  "total_token_count": 20, 
+  "data": [{
+      "result": "TD-B O OG-B OG-I O O QT-B O",
+      "utterance": "이날 고립됐다가 강원도 소방서에 구조된 인원은 98명에 이른다."
+    }]
 }
 ```
 
