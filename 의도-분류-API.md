@@ -1,6 +1,8 @@
 ## Overview
 
-### *** 해당 API는 삭제 되었습니다. 의도분류 Fine Tuning API로 대체 되었습니다. 
+<span style="color:red">
+ <b> 해당 API는 삭제 되었습니다. 의도분류-파인튜닝-API 로 대체 되었습니다. </b>
+</span>
 
 대규모 언어 데이터 신경망에 기반하여 파악하고자 하는 의도 문장을 학습시키고 분류하는 기술입니다.
 
@@ -113,7 +115,7 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. 파�
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp"
    headers = {
-        "x-client-key":"{apiKey}",
+        "x-client-key":"{client-key}",
         "x-client-signature":"{signature}",
         "x-auth-timestamp": "{timestamp}"],
         "Content-Type": "application/json",

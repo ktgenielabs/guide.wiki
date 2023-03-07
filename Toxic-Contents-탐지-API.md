@@ -97,7 +97,7 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/emotion-analysis"
    headers = {
-        "x-client-key":f"{apiKey}",
+        "x-client-key":f"{client-key}",
         "x-client-signature":f"{signature}",
         "x-auth-timestamp": f"{timestamp}"],
         "Content-Type": "application/json",

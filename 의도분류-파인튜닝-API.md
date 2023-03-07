@@ -93,7 +93,7 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. 파�
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/intent-classification"
    headers = {
-        "x-client-key":"{apiKey}",
+        "x-client-key":"{client-key}",
         "x-client-signature":"{signature}",
         "x-auth-timestamp": "{timestamp}"],
         "Content-Type": "application/json",

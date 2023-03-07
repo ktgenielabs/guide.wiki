@@ -97,7 +97,7 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/summarize-literature"
    headers = {
-        "x-client-key":"{apiKey}",
+        "x-client-key":"{client-key}",
         "x-client-signature":"{signature}",
         "x-auth-timestamp": "{timestamp}"],
         "Content-Type": "application/json",
