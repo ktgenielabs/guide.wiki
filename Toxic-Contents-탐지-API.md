@@ -99,7 +99,7 @@
    headers = {
         "x-client-key":f"{apiKey}",
         "x-client-signature":f"{signature}",
-        "x-auth-timestamp": f"{timestamp}"],
+        "x-auth-timestamp": f"{timestamp}",
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
