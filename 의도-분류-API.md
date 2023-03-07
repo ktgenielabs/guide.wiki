@@ -115,7 +115,7 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. 파�
    headers = {
         "x-client-key":"{apiKey}",
         "x-client-signature":"{signature}",
-        "x-auth-timestamp": "{timestamp}"],
+        "x-auth-timestamp": "{timestamp}",
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
