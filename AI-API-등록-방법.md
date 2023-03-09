@@ -54,10 +54,48 @@
 1. 구축이 완료된 API에 대해 상세 명세를 작성합니다.
     > [Developer Console > API Provider > API 등록현황](https://genielabs.ai/console/provider/status)
 
+### API 식별자/Base URL
+
 <table>
   <tr>
     <td>
-      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B8.PNG" width="1000"/>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/tutorial%20sample%2000.PNG" width="1000"/>
+    </td>
+  </tr>
+</table>
+
+- 아래 API 식별자 표기법을 참고하여 API 식별자 및 BaseURL을 작성합니다. **식별자가 잘못 작성될 경우 API 사용 불가능하니 유의 부탁 드립니다.**
+
+
+### Tutorial
+
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/tutorial%20sample%2001.PNG" width="1000"/>
+    </td>
+  </tr>
+</table>
+
+  - API 사용 방법
+    - API 사용 방법을 단계별로 작성합니다. 필요한 경우, 파라미터에 대한 설명을 추가하고 예시를 작성합니다.
+  - Sample
+    - Request에 대한 curl, python 샘플 두 종과 함께 Response 샘플을 작성합니다.
+
+### API 상세
+
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/tutorial%20sample%2002.PNG" width="1000"/>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/tutorial%20sample%2003.PNG" width="1000"/>
     </td>
   </tr>
 </table>
@@ -66,26 +104,17 @@
 <table>
   <tr>
     <td>
-      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B81.png" width="500"/></p>
-      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B82.png" width="500"/></p>
-    </td>
-    <td>
-      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B83.png" width="500"/></p>
-      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/API%EB%AA%85%EC%84%B84.png" width="500"/></p>
+      <p align="center"><img src="https://github.com/ktgenielabs/guide/blob/main/images/tutorial%20sample%2004.PNG" width="1000"/>
     </td>
   </tr>
 </table>
 
-- API 식별자: 아래 API 식별자 표기법을 참고. **식별자가 잘못 작성될 경우 API 사용 불가능.**
-- API 사용방법(Tutorial)
-  - API 사용 방법을 단계별로 상세하게 설명
-  - **예시 샘플 코드 작성**
-- API 상세
-  - Request Header는 [API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)에 따른 기본 고정 값 사용
-  - 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트값 작성
-      - json 객체의 경우 `Object` Type을 선택
-  - 해당 값 기반으로 Free Trial에서 API 호출이 이루어지며, 이 때 디폴트값으로 작성된 값을 호출 시 사용함
-- API 외부 URL로 이동: 외부 URL의 소개글만 제공하고자 하는 경우 (해당 링크로 바로 이동)
+  - API 규격에 맞는 요청타입, METHOD, 응답데이터타입, 통신 프로토콜을 선택합니다.
+  - Request Header는 [API 인증 방법](https://github.com/ktgenielabs/guide/wiki/AI-API-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)에 따른 기본 고정 값을 사용합니다.
+  - Request, Response Body 부분에 각 파라미터에 대한 자세한 설명 및 필수여부, 자료형, 디폴트 값 등을 규격에 맞게 작성합니다.
+    - 각 파라미터 값의 범위 작성 필수
+    - 적절한 예시를 보여줄 수 있는 데이터를 디폴트 값에 입력 (Free Trial 미리보기 테스트)
+- :link: 외부 URL의 소개글만 제공하고자 하는 경우에는 API 외부 URL로 이동하는 기능을 사용합니다.
 
 
 2. 명세 등록 시, 관리자가 확인 후 승인 또는 반려합니다.
@@ -102,8 +131,7 @@
 
 명세 작성이 승인된 API는 `API 배포` 로 표시되며, [AI Eco Space](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
 
-이후 Developer Console > API Provider > API 등록현황에서 자유롭게 명세서 수정이 가능합니다.
-
+이후 Developer Console > API Provider > API 등록현황에서 자유롭게 명세서 수정이 가능하며, 배포한 API에 대해 수정이 필요한 경우 `업데이트` 신청 접수 부탁 드립니다.
 
 
 ## (참고) GenieLabs REST API Endpoint Naming Convention
