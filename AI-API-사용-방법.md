@@ -1,6 +1,13 @@
 ## AI API Key 발급 방법
 
-AI API 사용을 위해서는 Genielabs 내 Developer Console > My Key 에서 `client-id`, `client-key`, `client-secret`을 발급받아야 합니다.
+AI API 사용을 위해서는 GenieLabs 내 Developer Console > My Key 에서 `client-id`, `client-key`, `client-secret`을 발급받아야 합니다.
+
+| Parameter     | Description                                                 |
+| ------------- | ----------------------------------------------------------- |
+| client-id     | Signature 생성시 사용되는 사용자별 ID 식별값                       |
+| client-key    | API 호출 시 Header에 포함되어야 하는 Authorization Key             |
+| client-secret | Signature 생성시 사용되는 암호화 키                                |
+
 
 ## AI API 공통 헤더
 
@@ -8,38 +15,23 @@ AI API 사용을 위해서는 Genielabs 내 Developer Console > My Key 에서 `c
 
 |       Name         | Description |
 | ------------------ | ----------- |
-|`x-client-key`      | 클라이언트에게 발급된 client-key |
-|`x-auth-timestamp`  | Timestamp 값 (`yyyyMMDD24hhmmssSSS`) (KST) |
-|`x-client-signature`| Signature 값 (client-id, client-secret, timestamp로 생성)|
-|`Content-Type`      | Application/json  |
+|`x-client-key`      | 클라이언트에게 발급된 `client-key` |
+|`x-auth-timestamp`  | `timestamp` 값 (yyyyMMDD24hhmmssSSS) (KST) |
+|`x-client-signature`| client-id, client-secret, timestamp로 생성한 `signature` 값 (생성 방법 아래 참고)|
+|`Content-Type`      | API 별 tutorial 참고  |
+
 
 - Response Header
 
 |       Name         | Description |
 | ------------------ | ----------- |
-|`Content-Type`      | Application/json|
+|`Content-Type`      | API 별 tutorial 참고 |
 |`Trx-Id`            | API 호출 시 생성된 Transaction ID|
 
-## AI API 인증 상세
 
-GenieLabs API는 발급받은 `client-id` 값과 `timestamp` (KST 기준)를 이용하여 `signature` 값을 생성하고, 이를 활용하여 인증을 수행합니다.
-
-이 때 **`timestamp`와 `signature` 값은 호출 시 마다 생성**되어야 하며, `timestamp`와 호출 시점의 시간차가 1분 이내여야 합니다.
-
-
-### 인증을 위한 값 (Genielabs에서 발급)
-
-| Parameter     | Description                                                 |
-| ------------- | ----------------------------------------------------------- |
-| client-id     | Signature 생성시 사용되는 사용자별 ID 식별값                         |
-| client-key    | API 호출 시 Header에 포함되어야 하는 Authorization Key             |
-| client-secret | Signature 생성시 사용되는 암호화 키                                |
-
-### 클라이언트 Signature 생성 방법
-
-Rest API의 경우, client-id와 timestamp 그리고 client-secret 값을 활용하여 Client Signature를 생성한 뒤, 이를 활용하여 인증하게 됩니다.
-
-- Client Signature 값은 client-id와 timestamp 값을 이어붙인 암호화 메세지 데이터에 client-secret 값을 암호화 키로 삼아 HMAC-SHA256알고리즘을 적용하여 생성합니다.
+## 클라이언트 Signature 생성 방법
+GenieLabs API는 발급받은 `client-id` 값과 `client-secret` 을 이용하여 `signature` 값을 생성하고, 이를 활용하여 인증을 수행합니다.
+- Signature 값은 client-id와 timestamp 값을 이어붙인 암호화 메세지 데이터에 client-secret 값을 암호화 키로 삼아 HMAC-SHA256 알고리즘을 적용하여 생성합니다.
 
 |                  |       구성      | 예시                                                         |
 | ---------------- | ----------------- | ------------------------------------------------------------ |
@@ -47,8 +39,29 @@ Rest API의 경우, client-id와 timestamp 그리고 client-secret 값을 활용
 | 암호화 키          |    client-secret     | 8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896 |
 | Signature        | (HMAC-SHA256적용)     | cb40bffdf0c6a447151468df8c6a511d2b1fa0f2f030734ab668979637dce409 |
 
+**이 때, 생성되는 `timestamp` 값은 호출 시점과 시간 차가 KST 기준 1분 이내여야 합니다.** 따라서 API 호출 시마다 timestamp, signature를 생성하도록 권장 드립니다. 
+
 
 * 각 언어별로 Signature를 생성하는 샘플 코드는 다음과 같습니다. 
+
+  * Python
+
+  ```python
+  from datetime import datetime
+  import hmac, hashlib
+  from pytz import timezone
+  
+  # timestamp 생성
+  timestamp = datetime.now(timezone("Asia/Seoul")).strftime("%Y%m%d%H%M%S%f")[:-3] 
+   
+  client_id = "TEST_CLIENT_ID";
+  client_secret = "8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896";
+  
+  # HMAC 기반 signature 생성
+  signature = hmac.new(
+        key=client_secret.encode("UTF-8"), msg= f"{client_id}:{timestamp}".encode("UTF-8"), digestmod=hashlib.sha256
+    ).hexdigest()
+  ```
 
   * Java
 
@@ -149,24 +162,6 @@ Rest API의 경우, client-id와 timestamp 그리고 client-secret 값을 활용
   }
   ```
   
-  * Python
-
-  ```python
-  from datetime import datetime
-  import hmac, hashlib
-  from pytz import timezone
-  
-  # timestamp 생성
-  timestamp = datetime.now(timezone("Asia/Seoul")).strftime("%Y%m%d%H%M%S%f")[:-3] 
-   
-  client_id = "TEST_CLIENT_ID";
-  client_secret = "8c1b1f08f68414d84ce31a66c2edcc2b43a72407fccc7699fd47c4ffd1b20896";
-  
-  # HMAC 기반 signature 생성
-  signature = hmac.new(
-        key=client_secret.encode("UTF-8"), msg= f"{client_id}:{timestamp}".encode("UTF-8"), digestmod=hashlib.sha256
-    ).hexdigest()
-  ```
 
 ## Rest API Response Status Code
 API 상태 응답 코드는 다음과 같습니다.
