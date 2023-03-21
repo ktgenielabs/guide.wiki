@@ -78,8 +78,8 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
-   	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
+   curl -k --header 'x-client-key: f{client_key}'
+   	--header 'x-client-signature: f{signature}' --header 'x-auth-timestamp: f{timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"user_id" : "NIPA", "ret_sentences" : 3, "diversity": "1", "domain": "1",
 	"data": ["숙소가 가깝고, 지하철을 타기 편합니다.", "좋은 아침입니다. 행복한 하루 되세요~"]}' https://aiapi.genielabs.ai/kt/nlp/paraphrasing
