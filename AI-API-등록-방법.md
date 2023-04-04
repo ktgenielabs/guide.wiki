@@ -28,8 +28,8 @@
 </table>
 
 2. API 등록 신청 페이지를 작성 후 등록 신청합니다. 
-    * 이용 범위와 상관 없이 API 리스트는 AI Eco Space에 노출되며, 범위에 따라 상세조회, API 사용 신청 권한이 설정됨
-    * `API 요약`에는 AI Eco Space 카드에 노출 될 한 문장 작성 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
+    * 이용 범위와 상관 없이 API 리스트는 노출되며, 범위에 따라 상세조회, API 사용 신청 권한이 설정됨
+    * `API 요약`에는 API 페이지 카드에 노출 될 한 문장 작성 (ex. ~기능, ~기술, ~제공 과 같은 형식으로 작성)
     * `API 소개`에는 서비스 개요, 특징, 활용 사례 등을 구체적으로 서술
     * API Serving 환경이 별도로 구축되어 있는 경우, `Dedi`로 표기 후 기타 요청사항에 연동 필요한 API 서버 정보 기입
     * API Serving 환경 구축이 필요한 경우, `Dedi` 또는 `Kubernetes` 환경 신청
@@ -129,7 +129,7 @@
   </tr>
 </table>
 
-명세 작성이 승인된 API는 `API 배포` 로 표시되며, [AI Eco Space](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
+명세 작성이 승인된 API는 `API 배포` 로 표시되며, [API](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
 
 이후 Developer Console > API Provider > API 등록현황에서 자유롭게 명세서 수정이 가능하며, 배포한 API에 대해 수정이 필요한 경우 `업데이트` 신청 접수 부탁 드립니다.
 
