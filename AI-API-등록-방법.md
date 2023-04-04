@@ -129,7 +129,7 @@
   </tr>
 </table>
 
-명세 작성이 승인된 API는 `API 배포` 로 표시되며, [API](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
+명세 작성이 승인된 API는 `API 배포` 로 표시되며, [API 페이지](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
 
 이후 Developer Console > API Provider > API 등록현황에서 자유롭게 명세서 수정이 가능하며, 배포한 API에 대해 수정이 필요한 경우 `업데이트` 신청 접수 부탁 드립니다.
 
