@@ -22,6 +22,29 @@
     |`code`| `Int`  | 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달|
     |`message`|`String`|에러인 경우 에러 내용 전달|
 
+    | Status Code | Code | Description |
+    |-------------|------|-------------|
+    |400          | 5000 | HTTP_INVALID_METHOD - HTTP Request Method(GET, POST) 오류 |
+    |             | 5001 | HTTP_REQ_BODY_PARAM_ERR - 요청 파라미터 설정 오류 |
+    |             | 5002 | Request Body 포맷 오류 - MULTIPART_PARSE_ERR   -   MULTIPART_READ_ERR   -   JSON_UNMARSHAL_ERR |
+    |401          | 5003 | AUTH_ERR - 인증 실패 |
+    |429          | 5004 | AIAPIUSAGE_DAILY_LIMIT_EXCEED - 일 호출 건 수 초과 |
+    |500          | 5005 | REQ_BODY_READ_ERR - Request Body data read 에러 |
+    |             | 5006 | HTTP_REQ_CREATE_ERR - http.Request() 에러 |
+    |             | 5007 | HTTP_SEND_REQ_ERR - 엔진 연동 에러(타임아웃 등) |
+    |             | 5008 | RESP_BODY_READ_ERR - Response Body data read 에러|
+    |             | ... | 등등 |
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
 * API 미터링 정보 Response에 추가
   * NLP API
     | Name | Type | Description|
