@@ -19,8 +19,8 @@
 * 엔진 상태 코드 및 메시지 Response에 추가
     | Name | Type | Description|
     |------|------|------------|
-    |`code`| `Int`  | 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달|
-    |`message`|`String`|에러인 경우 에러 내용 전달|
+    |`code`| `Int`  | 에러인 경우 HTTP 상태 코드와 구분을 위해 음수 값으로 전달 |
+    |`message`|`String`|에러인 경우 에러 내용 전달 |
 
     | Status Code | Code | Description |
     |-------------|------|-------------|
@@ -34,15 +34,6 @@
     |             | 5007 | HTTP_SEND_REQ_ERR - 엔진 연동 에러(타임아웃 등) |
     |             | 5008 | RESP_BODY_READ_ERR - Response Body data read 에러|
     |             | ... | 등등 |
-
-
-
-</div>
-
-<!--EndFragment-->
-</body>
-
-</html>
 
 
 * API 미터링 정보 Response에 추가
