@@ -33,8 +33,7 @@
     |500          | 5006 | HTTP_REQ_CREATE_ERR - http.Request() 에러 |
     |500          | 5007 | HTTP_SEND_REQ_ERR - 엔진 연동 에러(타임아웃 등) |
     |500          | 5008 | RESP_BODY_READ_ERR - Response Body data read 에러|
-    |500          | ... | 등등 |
-
+    |500          | 50xx | 등등 |
 
 * API 미터링 정보 Response에 추가
   * NLP API
