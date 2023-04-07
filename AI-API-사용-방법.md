@@ -168,8 +168,11 @@ API 상태 응답 코드는 다음과 같습니다.
 
 | Status Code | Description       |
 | ----------- | ----------------- |
-| 200         | 요청 성공         |
-| 301         | 서비스 유형 전환에 따른 AI API Serving 서비스 URL 변경 (Response Body에 URL 코드 전달) |
-| 400         | 파라미터 설정 오류  |
-| 401         | 권한 없음          |
-| 500         | 시스템 에러        |
+| 200 | 요청 성공                 |   
+| 301 | 서비스 유형 전환에 따른 AI API Serving 서비스 URL 변경   Response Body에 URL 코드 전달 | 
+| 400 | 파라미터 설정 오류(파라미터, 멀티파트 등)| 
+| 401 | 권한 없음 (인증 오류)         x-client-key,         x-client-signature, x-auth-timestamp 누락     x-client-key         인증 실패     x-auth-timestamp         포맷 오류 또는 만료     x-client-signature         인증 실패| 
+| 429 | 사용량 제한 초과 (일 호출 건 수 초과)| 
+| 500 | 시스템 에러| 
+
+
