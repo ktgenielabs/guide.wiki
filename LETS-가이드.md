@@ -16,9 +16,7 @@
 
   - Mi:dm LETS URL : [https://aiapi.genielabs.ai/lets-kit](https://aiapi.genielabs.ai/lets-kit)
 
-  \* 현재 가오픈 관련 인증서 이슈로 인해 크롬에서 접근 시 문제가 발생할 수 있습니다.​<br>
-\* 크롬 HTTPS 특정 도메인 비활성화 설정을 통해 정상 접근 가능합니다.<br>
-  \* 엣지 등의 브라우저에서는 정상 접근 가능합니다.
+  \* kt 업무용 PC를 통해 내부망으로 접근 시 보안프로그램과 보안정책으로 인해 파일 업로드 등의 일부 기능이 정상 동작하지 않을 수 있습니다.  외부망을 사용하는 별도 PC를 이용하시는 것을 권장 합니다.
 
 ## 2. 프로젝트 생성
 
@@ -32,14 +30,15 @@ NLU 서비스를 개발하기 위한 프로젝트를 관리합니다. 학습데�
 * Sentence Classification : 의도 분류 등의 classification 서비스 ([의도 분류 설명 보기](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=22))​<br>
 * Sentence Tagging Task : 개체명 인식 등의 서비스 ([개체명 인식 설명 보기](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=24))​
 
-## 3. Raw Corpus
+## 3. Raw Corpus 관리
 
-수집된 Raw Corpus를 관리하여 학습데이터 생성에 사용할 수 있습니다.  시스템의 모든 Raw Corpus 데이터 조회가 가능합니다.​
+수집된 Raw Corpus를 관리하여 학습데이터 생성에 사용할 수 있습니다. ​
 
 ![image](https://user-images.githubusercontent.com/69575531/211466083-0a549d78-73d3-42e0-a83b-e549bfe6c31a.png)
 1. 파일 업로드가 가능한 샘플 양식을 다운로드 합니다. (UTF-8 인코딩 csv 파일)​
 2. 새로운 Raw Corpus 파일을 생성합니다.​
 3. 그리드에서 Corpus 명칭 및 설명을 수정한 후 저장할 수 있습니다.​
+4. 상세페이지에서 [공유여부]를 '공유'로 설정하면, 모든 사용자가 학습데이터 생성 시 해당 데이터를 사용할 수 있습니다.​
 
 ## 4. 학습 데이터 관리
 사용자가 생성한 학습데이터를 조회하고, 새로운 학습데이터를 생성할 수 있습니다.​
@@ -89,41 +88,54 @@ NLU 서비스를 개발하기 위한 프로젝트를 관리합니다. 학습데�
 
 ## 4-6. 학습 데이터 관리 – 레이블 관리(개체명 인식)​
 개체명 인식 태깅에 사용할 태그를 관리할 수 있습니다.​
-<img width="937" alt="image" src="https://user-images.githubusercontent.com/69575531/211467119-da69ba99-917b-4d21-9299-7a109c628a08.png">
-1. 태깅 환경을 설정할 수 있습니다.
+<img width="937" alt="image" src="https://user-images.githubusercontent.com/69575531/231060542-c65dd66c-2efc-40c6-8733-97f14cf285b7.png">
+
+1. [기본 태그 가져오기]를 통해 자주 사용하는 6개의 기본 태그를 셋팅할 수 있습니다.  
+\- 해당 태그는 샘플이며, 해당 태그에 해당하는 학습데이터가 포함되어 있어야 합니다.  
+\- 학습데이터 생성 시 [raw corpus] 에 기본 6개 샘플을 학습할 수 있는 기본 데이터를 가져와 사용할 수 있습니다.  
 2. 파일 업로드 및 삭제 / 저장할 수 있습니다.
 3. 그리드에서 태그 및 설명, 색상을 편집할 수 있습니다.
 
-## 5. Experiments​
+## 5. 모델 실험​
 프로젝트 별 다양한 학습 실험을 진행하고 서비스로 배포할 수 있습니다.​
-<img width="937" alt="image" src="https://user-images.githubusercontent.com/69575531/211467202-75cfcfd2-737c-4813-bac8-295b7e13d394.png">
+
+<img width="937" alt="image" src="https://user-images.githubusercontent.com/69575531/231061496-da62afb0-3f70-4b67-9f19-df115a276570.png">
 1. 프로젝트를 선택하여 생성된 학습 실험 목록을 확인할 수 있습니다.​
 2. 여러 개의 학습 실험을 체크하여 성능을 비교할 수 있습니다.​
 3. 실험 탐색 버튼을 통해 실험 시작 및 상세 리포트를 확인할 수 있습니다.​
 
-## 5-1. Experiments - 생성​
+## 5-1. 모델 실험 - 생성​
 새로운 학습 실험을 생성할 수 있습니다.​
+
 <img width="937" alt="image" src="https://user-images.githubusercontent.com/69575531/211467286-a3bf8e9c-3a44-41a5-b1b6-31987d895e3a.png">
+ 
 1. ​​​학습 실험에 대한 설명을 입력할 수 있습니다.
-2. 등록되어 있는 엔진 및 학습데이터를 선택하여 새로운 학습 실험을 생성합니다.​
-​
-## 5-2. Experiments – 학습 파라미터 확인 및 실험 실행​
+2. 등록되어 있는 엔진 및 학습데이터를 선택하여 새로운 학습 실험을 생성합니다.​ 
+
+
+## 5-2. 모델 실험 – 학습 파라미터 확인 및 실험 실행​
 학습 파라미터를 설정하고 학습을 실행합니다.​
-<img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/211467381-c6c4908a-107f-44c3-ba12-502cd6fb3cbe.png">
+
+<img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/231061801-873a2cf4-eeec-4d9b-ac93-392d56d2d395.png">  
+
 1. 학습에 적용할 파라미터를 수정할 수 있습니다.
 2. 실험 상태에 따라 ‘학습 시작’, ‘학습 대기/학습 진행중’, ‘학습완료’ 등을 확인할 수 있습니다.​
 3. 해당 학습 인스턴스의 로그를 확인할 수 있습니다.
 
-## 5-3. Experiments – 실험 리포트
+## 5-3. 모델 실험 – 실험 리포트
 완료된 학습 실험 리포트 및 성능테스트, 서비스 배포 등을 진행할 수 있습니다.​
-<img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/211467478-e32b76bf-4303-4776-bffe-70fb4ecb50c5.png">
-1. 학습 완료된 모델을 사용하여 성능 테스트(배치)를 진행할 수 있습니다.​
-2. 해당 실험의 모델을 사용한 서비스 인스턴스를 생성하여 실제 추론 서비스로 사용할 수 있습니다.​<br>
-배포 시 NLU 인스턴스 관리 페이지로 이동하며, 인스턴스 생성 완료 후 [모델 업로드]를 클릭하여 해당 모델을 장착합니다.
 
-## 6. NLU 인스턴스 관리
+<img width="939" alt="image" src="https://user-images.githubusercontent.com/69575531/211467478-e32b76bf-4303-4776-bffe-70fb4ecb50c5.png">
+
+1. 학습 완료된 모델을 사용하여 성능 테스트(배치)를 진행할 수 있습니다.​
+2. 해당 실험의 모델을 사용한 서비스 인스턴스를 생성하여 실제 추론 서비스로 사용할 수 있습니다.<br>
+배포 시 [학습/추론 인스턴스 관리] 페이지로 이동하며, 인스턴스 생성 완료 후 [모델 업로드]를 클릭하여 해당 모델을 장착합니다.
+
+## 6. 학습/추론 인스턴스 관리
 사용자가 생성한 학습 및 서비스 인스턴스를 관리할 수 있습니다.​
-<img width="940" alt="image" src="https://user-images.githubusercontent.com/69575531/211467603-062eaff0-647a-464f-91a8-c7b600a6408d.png">
+
+<img width="940" alt="image" src="https://user-images.githubusercontent.com/69575531/231063736-6bb07702-3fbf-484e-963a-caf3d1a3389a.png">
+
 1. 학습 실험에서 [서비스 배포] 클릭 시, 자동으로 서비스 인스턴스가 생성됩니다. 생성 완료 시 [업로드]버튼을 클릭하여​
 모델을 업로드 후, API를 통해 추론서비스를 사용하실 수 있습니다.​
 2. 실제 추론서비스를 실시간으로 테스트할 수 있습니다.​
@@ -301,6 +313,16 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
     <td>결과 메시지</td>
   </tr>
   <tr>
+    <td colspan="2">input_token_count</td>
+    <td>Number</td>
+    <td>입력 문장의 토큰 개수</td>
+  </tr>
+  <tr>
+    <td colspan="2">total_token_count</td>
+    <td>Number</td>
+    <td>입력 문장 + 출력 문장의 토큰 개수 (의도분류의 경우 입력 문장 토큰수와 같음)</td>
+  </tr>
+  <tr>
     <td colspan="2">data</td>
     <td>JSON Array</td>
     <td></td>
@@ -322,6 +344,8 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
 {​
     "resultCode": "0000",​
     "result": "Execute Service Instance Success!",​
+    "input_token_count": 12,
+    "total_token_count": 12,
     "data": [​
         {​
             "result": "상품문의",​
@@ -343,35 +367,61 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
 
 <table>
   <tr>
-    <th colspan="2">Name</th>
+    <th colspan="3">Name</th>
     <th>Type</th>
     <th>Description​</th>
   </tr>
   <tr>
-    <td colspan="2">resultCode</td>
+    <td colspan="3">resultCode</td>
     <td>String</td>
     <td>결과: 0000(정상), 기타(오류)</td>
   </tr>
   <tr>
-    <td colspan="2">result</td>
+    <td colspan="3">result</td>
     <td>String</td>
     <td>결과 메시지</td>
   </tr>
   <tr>
-    <td colspan="2">data</td>
+    <td colspan="3">input_token_count</td>
+    <td>Number</td>
+    <td>입력 문장의 토큰 개수</td>
+  </tr>
+  <tr>
+    <td colspan="3">total_token_count</td>
+    <td>Number</td>
+    <td>입력 문장 + 출력 문장의 토큰 개수 (개체명인식의 경우 입력 문장 토큰수와 같음)</td>
+  </tr>
+  <tr>
+    <td colspan="3">data</td>
     <td>JSON Array</td>
     <td></td>
   </tr>
   <tr>
-    <td rowspan="2"></td>
-    <td>utterence</td>
+    <td rowspan="5"></td>
+    <td colspan="2">utterence</td>
     <td>String</td>
     <td>요청 텍스트</td>
   </tr>
   <tr>
-    <td>result</td>
+    <td colspan="2">result</td>
     <td>String</td>
     <td>개체명 인식 결과</td>
+  </tr>
+  <tr>
+    <td rowspan="3"></td>
+    <td>entity</td>
+    <td>String</td>
+    <td>추출된 개체명</td>
+  </tr>
+  <tr>
+    <td>word</td>
+    <td>String</td>
+    <td>대상 단어</td>
+  </tr>
+  <tr>
+    <td>index</td>
+    <td>Array[Number]</td>
+    <td>원 문장에서의 위치 index</td>
   </tr>
 </table>
 
@@ -379,11 +429,30 @@ def makeSignature(self, mTimeStamp, clientId, clientSecret):​
 {​
     "resultCode": "0000",​
     "result": "Execute Service Instance Success!",​
+    "input_token_count": 35,
+    "total_token_count": 35,
     "data": [​
         {​
-            "utterence": "타코그래프 기록을 보면 염씨는 1차 사고가 일어나기 22초 전 단 8초 동안에만 브레이크를 밟았다.",​
-            "result": "O O O PS-B QT-B O O TI-B TI-I O TI-B TI-I O O"​
+            "result": [​
+                        {​
+                            "entity": "DT", ​
+                            "word": "5일", ​
+                            "index": [15, 16]​
+                        }, ​
+                        {​
+                            "entity": "TI", ​
+                            "word": "오후", ​
+                            "index": [18, 19]​
+                        }, ​
+                        {​
+                            "entity": "LC", ​
+                            "word": "바쿠", ​
+                            "index": [31, 32]​
+                        }, ………​
+                      ],​
+            "utterence": "우리나라의 '김장 문화'가 5일 오후 아제르바이잔 수도 바쿠에서 열린 제8차 유네스코 무형유산위원회에서 인류무형유산으로 등재됐다."
         }​
+    ]
 }​
 ```
 
