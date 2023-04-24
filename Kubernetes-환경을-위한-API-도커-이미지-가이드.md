@@ -14,7 +14,18 @@ CMD "python", "-m", "api"
 * `priviledged`, unsafe `sysctl` 옵션 지양
   * [Kubernetes sysctl](https://kubernetes.io/ko/docs/tasks/administer-cluster/sysctl-cluster/) 참고
 
-### 3. GenieLabs 도커 레지스트리에 이미지 push
+### 3. 담당자에게 API 설치를 위한 정보 전달 
+* Harbor push할 서버 공인IP 정보
+* 도커 컨테이너 실행시 필요한 옵션 (docker run 명령어)
+* 도커 컨테이너 정상동작 확인 방법 (명령어, 스크립트 등)
+* 도커 컨테이너 호출 path (이미지명/태그명/사용 포트)
+* 폴더 마운트 필요 시, 필요한 용량 및 디렉토리 위치를 함께 전달
+  * PV에 마운트할 데이터가 있는 경우, 직접 접근제어 시스템을 통해서 데이터 업로드 필요
+  * 접근제어 시스템 접속을 위한 접근제어시스템 계정(사번) 및 서버 내부/외부 IP 전달
+* 기타 옵션 필요 시, 별도 협의
+
+
+### 4. GenieLabs 도커 레지스트리에 이미지 push
 
 ```shell
 sudo docker login HARBOR_ADDRESS
@@ -22,13 +33,3 @@ sudo docker login HARBOR_ADDRESS
 sudo docker tag SOURCE_IMAGE:TAG HARBOR_ADDRESS/PROJECT_NAME/IMAGE:TAG
 sudo docker push HARBOR_ADDRESS/PROJECT_NAME/IMAGE:TAG
 ```
-
-* 아래 내용 담당자에게 전달 (✉ genielabs@kt.com)
-  * Harbor push할 서버 공인IP 정보
-  * 도커 컨테이너 실행시 필요한 옵션 (docker run 명령어)
-  * 도커 컨테이너 정상동작 확인 방법 (명령어, 스크립트 등)
-  * 도커 컨테이너 호출 path (이미지명/태그명/사용 포트)
-* 폴더 마운트 필요 시, 필요한 용량 및 디렉토리 위치를 함께 전달
-  * PV에 마운트할 데이터가 있는 경우, 직접 접근제어 시스템을 통해서 데이터 업로드 필요
-  * 접근제어 시스템 접속을 위한 접근제어시스템 계정(사번) 및 서버 내부/외부 IP 전달
-* 기타 옵션 필요 시, 별도 협의
