@@ -69,7 +69,7 @@
 
 ### Tutorial
   - 예시
-    - [Markdown](https://github.com/ktgenielabs/guide/blob/main/tutorial-sample-v2)
+    - [Markdown](https://github.com/ktgenielabs/guide/blob/main/tutorial-sample-v2.md)
     - [Code](https://github.com/ktgenielabs/guide/blob/main/tutorial-sample-v2)
 
 <table>
