@@ -140,7 +140,7 @@
 
 API 기능 등 업데이트가 필요한 경우에는 Developer Console > API Provider > API 등록현황에서 API 업데이트를 신청합니다.
 
-**❗ API 업데이트가 접수되면 API 업데이트 프로세스가 종료되기 전까지 해당 API 사용이 불가능하므로 사전에 genielabs@kt.com으로  업데이트 내용 공유 부탁 드립니다. **
+❗ **API 업데이트가 접수되면 API 업데이트 프로세스가 종료되기 전까지 해당 API 사용이 불가능하므로 사전에 genielabs@kt.com으로  업데이트 내용 공유 부탁 드립니다.**
 
 **업데이트 계획 공유 양식**
 <table>
