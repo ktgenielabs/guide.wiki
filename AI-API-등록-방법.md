@@ -134,8 +134,39 @@
 
 명세 작성이 승인된 API는 `API 배포` 로 표시되며, [API 페이지](https://genielabs.ai/ecospace/api)에 해당 API가 노출됩니다.
 
-이후 Developer Console > API Provider > API 등록현황에서 자유롭게 명세서 수정이 가능하며, 배포한 API에 대해 수정이 필요한 경우 `업데이트` 신청 접수 부탁 드립니다.
+이후 Developer Console > API Provider > API 등록현황에서 자유롭게 명세서 수정이 가능합니다.
 
+## 5️⃣. API 업데이트
+
+API 기능 등 업데이트가 필요한 경우에는 Developer Console > API Provider > API 등록현황에서 API 업데이트를 신청합니다.
+
+❗ **API 업데이트가 접수되면 API 업데이트 프로세스가 종료되기 전까지 해당 API 사용이 불가능하므로 사전에 genielabs@kt.com으로  업데이트 내용 공유 부탁 드립니다. **
+
+**업데이트 계획 공유 양식**
+<table>
+  <tr>
+    <td>
+
+    ㅇ 작업 일시:
+
+    ㅇ 작업 내용: (연동 규격 변경 시 변경된 규격 전달 필수)
+
+    ㅇ 작업 시 API 사용 영향: 
+  </tr>
+</table>
+
+**업데이트 결과 공유 양식**
+<table>
+  <tr>
+    <td>
+
+    ㅇ 작업 일시:
+
+    ㅇ 작업 내용:
+ 
+    ㅇ API 테스트 결과:
+  </tr>
+</table>
 
 ## (참고) GenieLabs REST API Endpoint Naming Convention
 
