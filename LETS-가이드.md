@@ -5,7 +5,9 @@
   필수 항목 작성 후 담당자에게 메일로 제출해 주시면, 자체심사 후 계정 발급 메일을 발송해 드립니다.​<br>
    \- 필수 항목 : 사용자 성명, 연락처, 소속 기관, 사용 목적​
 
-  - LETS 담당자 메일 주소 : [jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)​​
+  - LETS 담당자 메일 주소 :​<br>
+   \* 수신 : [jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)​​​<br>
+   \* 참조 : [hayoung.lee@algograp.com](mailto:hayoung.lee@algograp.com)​​​
 
   \* 메일 제목 예시) [KT MIDEUM LETS] 서비스 이용 신청
 
