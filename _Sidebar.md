@@ -13,7 +13,6 @@
 #### LETS 가이드
 - [LETS 가이드](https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-<!--
 #### 초거대 AI API 사용 가이드
 - [감정분류(화남 인지) API](https://github.com/ktgenielabs/guide/wiki/%EA%B0%90%EC%A0%95%EB%B6%84%EB%A5%98(%ED%99%94%EB%82%A8-%EC%9D%B8%EC%A7%80)-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [긍부정분류 API](https://github.com/ktgenielabs/guide/wiki/%EA%B8%8D%EB%B6%80%EC%A0%95-%EB%B6%84%EB%A5%98-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
@@ -29,4 +28,3 @@
 - [뉴스 요약 API](https://github.com/ktgenielabs/guide/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-API)
 - [문법교정 API](https://github.com/ktgenielabs/guide/wiki/%EB%AC%B8%EB%B2%95%EA%B5%90%EC%A0%95-API)
 - [개체명 인식 API](https://github.com/ktgenielabs/guide/wiki/%EA%B0%9C%EC%B2%B4%EB%AA%85-%EC%9D%B8%EC%8B%9D-API)
--->
