@@ -91,13 +91,13 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/named-entity-recognition"
    headers = {
-        "x-client-key":"{client-key}",
-        "x-client-signature":"{signature}",
-        "x-auth-timestamp": "{timestamp}",
+        "x-client-key":f"{client-key}",
+        "x-client-signature":f"{signature}",
+        "x-auth-timestamp": f"{timestamp}",
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
-   body = json.dumps({"serviceInstanceId" : "hma18it", "utterance":"이날 고립됐다가 강원도 소방서에 구조된 인원은 98명에 이른다."}) 
+   body = json.dumps({"serviceInstanceId" : "hrma18it", "utterance":"이날 고립됐다가 강원도 소방서에 구조된 인원은 98명에 이른다."}) 
    response = requests.post(url, data=body, headers=headers, verify=False)
    if response.status_code == 200:
        try:
