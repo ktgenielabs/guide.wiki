@@ -84,9 +84,9 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/dialect"
    headers = {
-        "x-client-key":"{client-key}",
-        "x-client-signature":"{signature}",
-        "x-auth-timestamp": "{timestamp}",
+        "x-client-key":f"{client-key}",
+        "x-client-signature":f"{signature}",
+        "x-auth-timestamp": f"{timestamp}",
         "Content-Type": "application/json",
         "charset": "utf-8",
     }   
