@@ -51,7 +51,7 @@
     <tr>
       <td colspan="3"><code>resultcode</code></td>
       <td>String</td>
-      <td>결과: 0000(정상), 9001(서비스 내부 요류), 9999(기타 오류)</td>
+      <td>결과: 0000(정상), 9001(서비스 내부 오류), 9999(기타 오류)</td>
     </tr>
     <tr>
       <td colspan="3"><code>resultMessage</code></td>
