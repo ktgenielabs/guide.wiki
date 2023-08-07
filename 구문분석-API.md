@@ -96,7 +96,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"data":{"src" : "덕분에 우리 과학의 미래가 밝습니다.", "srcType" : "T"}}' https://aiapi.genielabs.ai/kt/nlp/syntax-analysis
