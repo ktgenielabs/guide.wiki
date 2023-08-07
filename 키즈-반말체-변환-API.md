@@ -88,7 +88,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"input" : "강아지는 언제나 귀여운 것 같습니다", "mode" : "kids", "appid" : "NIPA" }' https://aiapi.genielabs.ai/kt/nlp/dynamic-styling
