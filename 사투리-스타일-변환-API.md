@@ -73,7 +73,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"data" : "표준어|충청도|저는 운동하는 것을 좋아해요"}' https://aiapi.genielabs.ai/kt/nlp/dialect
