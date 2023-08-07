@@ -104,7 +104,7 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. 파�
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"workspaceId" : "WORKSPACE_ID", "message" : "보험료 입금 계좌 알려줘" }' https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp
