@@ -78,7 +78,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"user_id" : "NIPA", "ret_sentences" : 3, "diversity": "1", "domain": "1",
