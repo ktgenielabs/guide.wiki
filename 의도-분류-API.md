@@ -115,7 +115,7 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. 파�
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp"
    headers = {
-        "x-client-key": f"{client-key}",
+        "x-client-key": f"{client_key}",
         "x-client-signature": f"{signature}",
         "x-auth-timestamp": f"{timestamp}",
         "Content-Type": "application/json",
