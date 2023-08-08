@@ -86,7 +86,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"user_id" : "NIPA", "data" : [{"sentence" : "집도 없는 새끼가 무슨 차를 사냐?"}, {"sentence" : "와 진짜 잘한다. 우리나라에 그런 선수가 있다니 행복하네요."}]}' https://aiapi.genielabs.ai/kt/nlp/toxic-classifier
