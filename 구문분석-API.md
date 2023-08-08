@@ -107,7 +107,7 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/syntax-analysis"
    headers = {
-        "x-client-key":f"{client-key}",
+        "x-client-key":f"{client_key}",
         "x-client-signature":f"{signature}",
         "x-auth-timestamp": f"{timestamp}",
         "Content-Type": "application/json",
