@@ -86,7 +86,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"text" : "고객:예 그렇게 해주세요 상담사:그럼 고객님 현재 팩스 또는 메일로 받아보실 수가 있고요 어느 방법이 편리하십니까 고객:팩스로 보내주시고요", "beam_size" : 3 }' https://aiapi.genielabs.ai/kt/nlp/summarize-consulting
