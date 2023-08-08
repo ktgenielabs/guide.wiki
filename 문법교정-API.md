@@ -90,7 +90,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"text" : ["영어회화를 공부 해 보고 싶은데", "해운대아쿠아리움", "안뇽"]}' https://aiapi.genielabs.ai/kt/nlp/grammar-checker
@@ -101,7 +101,7 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/grammar-checker"
    headers = {
-        "x-client-key":f"{client-key}",
+        "x-client-key":f"{client_key}",
         "x-client-signature":f"{signature}",
         "x-auth-timestamp": f"{timestamp}",
         "Content-Type": "application/json",
