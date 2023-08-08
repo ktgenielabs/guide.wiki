@@ -76,7 +76,7 @@
 ### Request
 - curl 명령어 사용 시,
     ``` shell
-    curl -k --header 'x-client-key: {client-key}'
+    curl -k --header 'x-client-key: {client_key}'
 	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"text" : "재미있게 잘봤습니다 후속편을 기다리게 만드네요", "top_n" : 3 }' https://aiapi.genielabs.ai/kt/nlp/sentiment-analysis
