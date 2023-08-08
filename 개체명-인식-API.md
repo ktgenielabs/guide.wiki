@@ -80,7 +80,7 @@
 ### Request
 - curl 명령어 사용 시,
    ``` shell
-   curl -k --header 'x-client-key: {client-key}'
+   curl -k --header 'x-client-key: {client_key}'
    	--header 'x-client-signature: {signature}' --header 'x-auth-timestamp: {timestamp}'
 	--header 'Content-Type: application/json' --header 'charset: utf-8'
 	-d '{"serviceInstanceId" : "hma18it", "utterance":"이날 고립됐다가 강원도 소방서에 구조된 인원은 98명에 이른다." }' https://aiapi.genielabs.ai/kt/nlp/named-entity-recognition
@@ -91,7 +91,7 @@
    import requests
    url = "https://aiapi.genielabs.ai/kt/nlp/named-entity-recognition"
    headers = {
-        "x-client-key":f"{client-key}",
+        "x-client-key":f"{client_key}",
         "x-client-signature":f"{signature}",
         "x-auth-timestamp": f"{timestamp}",
         "Content-Type": "application/json",
