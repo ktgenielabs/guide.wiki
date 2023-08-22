@@ -13,7 +13,8 @@ API 사용을 위해서 학습(파인튜닝)된 모델이 필요합니다. 파�
 <!-- [의도분류학습(파인튜닝) 가이드](https://github.com/ktgenielabs/guide/wiki/%EC%9D%98%EB%8F%84-%EB%B6%84%EB%A5%98-%ED%95%99%EC%8A%B5(%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D-)%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하세요. -->
 
 ## Request 
-- Base URL: https://aiapi.genielabs.ai/kt/nlp/aicc-shinhan-nlp
+- Base URL: https://aiapi.genielabs.ai/lets-api + 서비스 추론 URL (NLU 인스턴스 관리에서 확인 가능)​ 
+            ->LETS을 통해 모델 학습/생성 (https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)
 - Method: `POST`
 - Request Header
     |   Name   |     Type        |            Description            |
