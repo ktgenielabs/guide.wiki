@@ -8,6 +8,12 @@
   * 미지원 예시: http GET 전송 방식으로 데이터를 담아 POST로 전송 불가 (ex. `http://localhost/example?user=id&arrList=%EB%AF...`)
   * 연동 요청형식은 `Content-Type application/json` 권장
   * TCP 소켓을 활용한 별도 처리 필요 시 협의 필요
+  * 예시 
+    | API 명 | |버전|v0.0|
+    |--------|-|----|----|
+    |**API 설명**| |
+    |**통신 프로토콜**| `HTTP` |**메소드**| `POST` |
+    |**API URL**| - | **포트** | `80` |
 
 * `Request`/`Response` 파라미터 규격 Tips
   * mandatory, optional 구분 필수
@@ -15,6 +21,12 @@
     * 문자열 인코딩은 `UTF-8` 사용
   * 성공, 실패, 예외 등 다양한 케이스에 대한 응답코드 정상 동작하는지 확인
   * **G/W와 연동검토(혹은 연동개발) 중 응답결과 및 JSON 응답 파라미터 임의 수정 지양**
+  * 예시
+    | 구분 | 항목명 | 자료형(Type) | 설명 | 필수 여부 | 비고 (Sample 값 등) |
+    |------|-------|-------------|------|-----------|-------------------|
+    | Header | `Content-Type` | `application/json` | - | Y |- |
+    | Body   |`param1`| `String` | - | Y |- |
+    |        |`param2`| `json`   | - | N |- |
 
 * 엔진 상태 코드 및 메시지 Response에 추가
     | Name | Type | Description|
