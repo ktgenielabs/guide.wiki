@@ -27,3 +27,4 @@
 - [뉴스 요약 API](https://github.com/ktgenielabs/guide/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-API)
 - [문법교정 API](https://github.com/ktgenielabs/guide/wiki/%EB%AC%B8%EB%B2%95%EA%B5%90%EC%A0%95-API)
 - [개체명 인식 API](https://github.com/ktgenielabs/guide/wiki/%EA%B0%9C%EC%B2%B4%EB%AA%85-%EC%9D%B8%EC%8B%9D-API)
+- [통합요약](https://github.com/ktgenielabs/guide/wiki/%ED%86%B5%ED%95%A9%EC%9A%94%EC%95%BD)
