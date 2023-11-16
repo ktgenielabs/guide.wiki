@@ -2,7 +2,7 @@
 사용자가 전달한 상담대화문 텍스트를 요약하는 기술입니다.
 
 ## 기술 설명
-생성 요약(Abstractive Summarization) 기술은 AI를 활용하여 뉴스 기사, 멀티턴 대화 등을 요약하는 문장을 생성하는 기술이며, KT가 연구하는 상담대화 요약 생성은 이 중 상담에 특화된 기술입니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+생성 요약(Abstractive Summarization) 기술은 AI를 활용하여 뉴스 기사, 멀티턴 대화 등을 요약하는 문장을 생성하는 기술이며, KT가 연구하는 상담대화 요약 생성은 이 중 상담에 특화된 기술입니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=23)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/summarize-consulting
