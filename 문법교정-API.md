@@ -2,7 +2,7 @@
 사용자가 전달한 텍스트의 문법을 교정하는 기술입니다.
 
 ## 기술 설명
-한국어 교정 기술은 Large AI를 활용하여 문장의 오류를 수정 교정해주는 기술입니다. 자체적인 응용으로의 활용 뿐 아니라 다양한 응용의 전처리/후처리 단계에서 활용할 수 있습니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+한국어 교정 기술은 Large AI를 활용하여 문장의 오류를 수정 교정해주는 기술입니다. 자체적인 응용으로의 활용 뿐 아니라 다양한 응용의 전처리/후처리 단계에서 활용할 수 있습니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=135)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/grammar-checker
