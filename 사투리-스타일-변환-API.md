@@ -2,7 +2,7 @@
 사용자가 전달한 텍스트를 사투리 스타일로 변환하는 기술입니다.
 
 ## 기술 설명
-6종의 사투리로 변환하는 기능을 제공합니다.(표준어, 충청도, 강원도, 전라도, 경상도, 제주도) 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+6종의 사투리로 변환하는 기능을 제공합니다.(표준어, 충청도, 강원도, 전라도, 경상도, 제주도) 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=21)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/dialect
