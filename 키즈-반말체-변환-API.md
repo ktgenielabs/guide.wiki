@@ -2,7 +2,7 @@
 키즈/반말체 기술은 입력 문장을 반말투로 변환하는 기술입니다.
 
 ## 기술 설명
-일부 단어 치환, 문장의 서술어 변환에만 그치지 않고 원 문장의 의미를 유지한 채 문장의 구조를 변환합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+일부 단어 치환, 문장의 서술어 변환에만 그치지 않고 원 문장의 의미를 유지한 채 문장의 구조를 변환합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=21)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/dynamic-styling
