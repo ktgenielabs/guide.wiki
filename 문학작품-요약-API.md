@@ -2,7 +2,7 @@
 사용자가 전달한 문학작품 텍스트를 요약하는 기술입니다.
 
 ## 기술 설명
-문학 작품을 적절하게 요약하고 내용을 요약하는 문장을 만들어 전체 문학 작품을 읽어보지 않고도 요약문을 통해 내용을 이해할 수 있도록 합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+문학 작품을 적절하게 요약하고 내용을 요약하는 문장을 만들어 전체 문학 작품을 읽어보지 않고도 요약문을 통해 내용을 이해할 수 있도록 합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=134)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/summarize-literature
