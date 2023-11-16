@@ -2,7 +2,7 @@
 사용자가 전달한 뉴스 텍스트를 요약하는 기술입니다.
 
 ## 기술 설명
-뉴스 요약에 특화된 기술로서 뉴스의 핵심 내용을 적절하게 요약하여 전체 기사를 읽어보지 않고도 요약문을 통해 내용을 이해할 수 있습니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+뉴스 요약에 특화된 기술로서 뉴스의 핵심 내용을 적절하게 요약하여 전체 기사를 읽어보지 않고도 요약문을 통해 내용을 이해할 수 있습니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=136)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/summarize-news
