@@ -2,7 +2,7 @@
 사용자가 전달한 텍스트의 문장 내에 유해표현(Toxic Contents)이 포함되어 있는지 여부를 판별한다.
 
 ## 기술 설명
-언어모델의 학습/평가, 문장생성 등의 기반 서비스 단계에서 입/출력 문장에서 유해표현을 탐지하여 대응하기 위해 활용이 가능합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+언어모델의 학습/평가, 문장생성 등의 기반 서비스 단계에서 입/출력 문장에서 유해표현을 탐지하여 대응하기 위해 활용이 가능합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=131)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/toxic-classifier
