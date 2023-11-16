@@ -2,7 +2,7 @@
 긍부정 분류 기술은 AI를 활용하여 문장의 전반적인 분위기를 감지할 수 있도록 분류하며, 2개의 서로 다른 감정 상태(긍정, 부정)을 분류하는 기술입니다.
 
 ## 기술 설명
-텍스트에 해당하는 긍부정 정보를 분류하고, 긍부정 표현부(긍부정 표현이 잘 드러나는 단어들)의 위치 정보를 추출하여 응답하는 기능을 제공합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+텍스트에 해당하는 긍부정 정보를 분류하고, 긍부정 표현부(긍부정 표현이 잘 드러나는 단어들)의 위치 정보를 추출하여 응답하는 기능을 제공합니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=112)를 참고하세요. 
 
 ## Request
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/sentiment-analysis
