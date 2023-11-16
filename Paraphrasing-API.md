@@ -2,7 +2,7 @@
 입력된 문장과 유사한 문장을 생성하는 기술입니다.
 
 ## 기술 설명
-데이터 증강 용도로 활용이 가능하고 생성 문장수, Diversity(생성 문장의 다양성 정도)를 선택할 수 있습니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+데이터 증강 용도로 활용이 가능하고 생성 문장수, Diversity(생성 문장의 다양성 정도)를 선택할 수 있습니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=114)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/paraphrasing
