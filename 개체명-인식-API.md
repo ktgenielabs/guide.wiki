@@ -2,7 +2,7 @@
 사용자가 입력한 문장에서 개체명(사전명)을 분류하는 기술입니다.
 
 ## 기술 설명
-개체명 인식(Named Entity Recognition)은 말 그대로 이름을 가진 개체를 인식하는 것으로, 어떤 이름을 의미하는 단어를 보고 그 단어가 어떤 유형인지를 인식하는 기술입니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/tech/space/introList?boardRegCd=NL)를 참고하세요. 
+개체명 인식(Named Entity Recognition)은 말 그대로 이름을 가진 개체를 인식하는 것으로, 어떤 이름을 의미하는 단어를 보고 그 단어가 어떤 유형인지를 인식하는 기술입니다. 자세한 설명은 [**GenieLabs**](https://genielabs.ai/techspace/detail?domain=nlp&contentsSeq=24)를 참고하세요. 
 
 ## Request 
 - Base URL: https://aiapi.genielabs.ai/kt/nlp/named-entity-recognition
