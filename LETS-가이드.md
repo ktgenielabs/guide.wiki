@@ -15,7 +15,7 @@
 ### 2. 로그인 방법
   지니랩스 계정 로그인 (Genielabs LOGIN버튼 클릭) 또는 별도 발급받으신 계정과 초기 비밀번호를 통해 로그인 가능합니다.  
 
-* [믿:음 LETS URL : https://aiapi.genielabs.ai/lets-kit](https://aiapi.genielabs.ai/lets-kit)
+* [믿:음 LETS URL : https://lets.genielabs.ai/lets-kit](https://lets.genielabs.ai/lets-kit)
 
   \* 업무용 PC를 통해 내부망으로 접근 시 보안프로그램과 보안정책으로 인해 파일 업로드 등의 일부 기능이 정상 동작하지 않을 수 있습니다.  
      외부망을 사용하는 별도 PC를 이용하시는 것을 권장 합니다.
@@ -251,7 +251,7 @@ Sentence tagging task 사용할 태그를 관리합니다.​
 
 ## Request
 
-1. Base URL : https://aiapi.genielabs.ai/lets-api + 서비스 추론 URL (NLU 인스턴스 관리에서 확인 가능)​
+1. Base URL : https://lets.genielabs.ai/lets-api + 서비스 추론 URL (NLU 인스턴스 관리에서 확인 가능)​
 2. Method : POST​
 
 3. Request Header  
@@ -292,14 +292,14 @@ curl -k --header 'clientId: {clientId}'
 --header 'timestamp: {timestamp}'  
 --header 'Content-Type: application/json' 
           -d '{"serviceInstanceId" : "{serviceInstanceId}", "nluType" : "{nluType}" , "apiType" : "002", "utterance" : "테스트입니다." }' 
-https://aiapi.genielabs.ai/lets-api/service/instance/{nluType}/{serviceInstanceId}/service​
+https://lets.genielabs.ai/lets-api/service/instance/{nluType}/{serviceInstanceId}/service​
 ```
 
 2. Python
 ```python
 import json​
 import requests​
-url = "https://aiapi.genielabs.ai/lets-api/service/instance/{nlutype}/{serviceInstanceId}/service"​
+url = "https://lets.genielabs.ai/lets-api/service/instance/{nlutype}/{serviceInstanceId}/service"​
 headers = {​
      "clientId": "{clientId}",​
      "signature": "{signature}",​
@@ -327,14 +327,14 @@ curl -k --header 'clientId: b459a188-ac49-40f8-a8d7-1c5ba145fab'
 --header 'timestamp: 20230102102130901'  
 --header 'Content-Type: application/json' 
           -d '{"serviceInstanceId" : "qmu3y9tk", "nluType" : "001" , "apiType" : "002", "utterance" : "테스트입니다." }' 
-https://aiapi.genielabs.ai/lets-api/service/instance/001/qmu3y9tk/service​
+https://lets.genielabs.ai/lets-api/service/instance/001/qmu3y9tk/service​
 ```
 
 2. Python
 ```python
 import json​
 import requests​
-url = "https://aiapi.genielabs.ai/lets-api/service/instance/001/qmu3y9tk/service"​
+url = "https://lets.genielabs.ai/lets-api/service/instance/001/qmu3y9tk/service"​
 headers = {​
      "clientId":"b459a188-ac49-40f8-a8d7-1c5ba145fa5b",​
      "signature":"027fdc1eb25a153ffc6b5bebd848115deb7523c57fa3e12099fa9bd5f3f7e40a",​
